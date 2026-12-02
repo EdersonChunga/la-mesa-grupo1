@@ -1,0 +1,14 @@
+# Despliegue continuo del FRONTEND en Netlify.
+# En Netlify: Base directory = frontend  ·  cada push a GitHub vuelve a publicar el sitio.
+[build]
+  command = "npm ci && npm test -- --ci && npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# Single Page Application: todas las rutas las resuelve React Router
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

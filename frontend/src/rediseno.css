@@ -1,0 +1,102 @@
+/* =====================================================================
+   LA MESA v3 · SISTEMA DE DISEÑO
+   Los mismos tokens (colores, radios, sombras y tiempos) están en Figma,
+   página "🎨 Sistema de diseño", para que diseño y código coincidan.
+   ===================================================================== */
+:root {
+  /* Color */
+  --lm-primary: #C2410C;        /* Terracota (acción principal)   */
+  --lm-primary-dark: #9A3412;   /* Terracota hover / presionado   */
+  --lm-aji: #F59E0B;            /* Ají amarillo (acentos)          */
+  --lm-hierba: #15803D;         /* Éxito / disponible              */
+  --lm-cacao: #1F1611;          /* Texto fuerte / menú admin       */
+  --lm-cream: #FBF8F3;          /* Fondos suaves                   */
+  --lm-border: #E7E0D8;
+  /* Tipografía */
+  --lm-font-display: 'Playfair Display', Georgia, serif;
+  --lm-font-text: 'Inter', system-ui, sans-serif;
+  /* Forma y profundidad */
+  --r-sm: 8px; --r-md: 12px; --r-lg: 18px; --r-pill: 999px;
+  --sombra-1: 0 1px 2px rgba(31,22,17,.06), 0 1px 1px rgba(31,22,17,.04);
+  --sombra-2: 0 8px 20px rgba(31,22,17,.10);
+  --sombra-3: 0 20px 44px rgba(31,22,17,.16);
+  /* Movimiento (idénticos a las transiciones del prototipo de Figma) */
+  --dur-rapida: 120ms;  /* presionar           */
+  --dur-media: 200ms;   /* hover               */
+  --dur-lenta: 450ms;   /* cambio de pantalla  */
+  --ease: cubic-bezier(.22,.8,.3,1);
+  --ease-rebote: cubic-bezier(.34,1.56,.64,1);
+}
+
+/* ---------- Tipografía editorial ---------- */
+h1, .h1, h2, .h2, .display-4, .display-6, .titulo-display { font-family: var(--lm-font-display); letter-spacing: -.01em; }
+h3, .h3, h4, h5, h6, .h5, .h6 { font-family: var(--lm-font-text); }
+.titulo-display em { font-style: italic; color: var(--lm-primary); }
+.sobre { font-family: var(--lm-font-text); }
+
+/* ---------- Accesibilidad ---------- */
+.saltar { position: fixed; left: 1rem; top: -60px; z-index: 4000; background: var(--lm-cacao); color: #fff !important; padding: .6rem 1rem; border-radius: var(--r-sm); font-weight: 600; text-decoration: none; transition: top var(--dur-media) var(--ease); }
+.saltar:focus { top: 1rem; }
+:focus-visible { outline: 3px solid #FDBA74; outline-offset: 2px; }
+.btn:focus-visible { box-shadow: 0 0 0 .25rem rgba(194,65,12,.35); }
+main:focus { outline: none; }
+
+/* ---------- Botones: estados uniformes (default · hover · presionado · deshabilitado) ---------- */
+.btn { border-radius: var(--r-md); transition: transform var(--dur-media) var(--ease), box-shadow var(--dur-media), background-color var(--dur-media), color var(--dur-media), border-color var(--dur-media); }
+.btn:active:not(:disabled) { transition-duration: var(--dur-rapida); }
+.btn.disabled, .btn[aria-disabled='true'] { pointer-events: none; opacity: .55; }
+
+/* ---------- Barra superior con efecto vidrio ---------- */
+.topbar { background: rgba(255,255,255,.86); backdrop-filter: saturate(160%) blur(10px); -webkit-backdrop-filter: saturate(160%) blur(10px); }
+[data-bs-theme='dark'] .topbar { background: rgba(27,22,19,.86); }
+
+/* ---------- Tarjetas ---------- */
+.tarjeta { border-radius: var(--r-lg); box-shadow: var(--sombra-1); border-color: var(--lm-border); }
+
+/* ---------- Carta (nueva pantalla) ---------- */
+.carta-filtros { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; position: sticky; top: 76px; z-index: 4; }
+.carta-buscar { max-width: 320px; }
+.chip { border: 1px solid var(--lm-border); background: transparent; color: inherit; border-radius: var(--r-pill); padding: .45rem 1rem; font-weight: 600; font-size: .92rem; transition: transform var(--dur-media) var(--ease), background var(--dur-media), color var(--dur-media), border-color var(--dur-media), box-shadow var(--dur-media); }
+.chip small { opacity: .6; margin-left: .25rem; font-weight: 500; }
+.chip:hover { border-color: var(--lm-primary); color: var(--lm-primary); transform: translateY(-2px); }
+.chip:active { transform: scale(.96); transition-duration: var(--dur-rapida); }
+.chip.activo { background: var(--lm-primary); border-color: var(--lm-primary); color: #fff; box-shadow: 0 6px 14px rgba(194,65,12,.28); animation: pop .35s var(--ease-rebote); }
+.carta-item { overflow: hidden; display: flex; flex-direction: column; animation: subir .5s var(--ease) calc(var(--i, 0) * 50ms) both; }
+.carta-item:hover { transform: translateY(-6px); box-shadow: var(--sombra-3); border-color: #F3C5AE; }
+.carta-item:hover .foto img { transform: scale(1.08); }
+.carta-precio { font-weight: 700; color: var(--lm-primary); white-space: nowrap; }
+.carta-etiqueta { background: var(--lm-cream) !important; color: #7C5A43 !important; border: 1px solid var(--lm-border); font-weight: 600; }
+.carta-sin-foto { aspect-ratio: 4 / 3; display: grid; place-items: center; color: rgba(255,255,255,.9); font-family: var(--lm-font-display); font-size: 4rem; font-style: italic; transition: filter var(--dur-lenta); }
+.carta-item:hover .carta-sin-foto { filter: saturate(1.25) brightness(1.05); }
+.cat-postres { background: linear-gradient(135deg, #F59E0B, #C2410C); }
+.cat-bebidas { background: linear-gradient(135deg, #7C3AED, #4C1D95); }
+.cat-entradas, .cat-fondos { background: linear-gradient(135deg, #C2410C, #7C2D12); }
+.carta-cta { background: var(--lm-cream); }
+
+/* ---------- Aviso: backend apagado (puertos distintos) ---------- */
+.aviso-servidor { position: sticky; top: 0; z-index: 3500; background: #7F1D1D; color: #FEE2E2; padding: .6rem 1rem; font-size: .92rem; text-align: center; animation: subir .4s var(--ease); }
+.aviso-servidor code { color: #FDE68A; }
+
+/* ---------- Avisos (toast) con barra de tiempo ---------- */
+.toast { position: relative; overflow: hidden; border-radius: var(--r-md); box-shadow: var(--sombra-3); }
+.toast-tiempo { position: absolute; left: 0; bottom: 0; height: 3px; width: 100%; background: rgba(255,255,255,.75); transform-origin: left; animation: vaciar var(--dur, 3800ms) linear forwards; }
+@keyframes vaciar { from { transform: scaleX(1); } to { transform: scaleX(0); } }
+
+/* ---------- Botón flotante "Reservar" (celular) ---------- */
+.fab-reservar { position: fixed; right: 1rem; bottom: 1rem; z-index: 1500; background: var(--lm-primary); color: #fff !important; font-weight: 700; text-decoration: none; padding: .9rem 1.4rem; border-radius: var(--r-pill); box-shadow: 0 12px 28px rgba(194,65,12,.45); animation: pop .5s var(--ease-rebote) .6s both; transition: transform var(--dur-media) var(--ease); }
+.fab-reservar:active { transform: scale(.94); }
+
+/* ---------- Tema oscuro para lo nuevo ---------- */
+[data-bs-theme='dark'] .chip { border-color: #3A322C; }
+[data-bs-theme='dark'] .carta-etiqueta { background: #2A231E !important; color: #E7CDB8 !important; border-color: #3A322C; }
+[data-bs-theme='dark'] .carta-cta { background: #211B17; }
+[data-bs-theme='dark'] .titulo-display em { color: #FB923C; }
+
+@media (max-width: 575px) {
+  .carta-filtros { position: static; }
+  .carta-buscar { max-width: none; }
+}
+
+/* ---------- Interruptor de tema más fácil de encontrar (T7 fue la tarea más lenta) ---------- */
+.tema-btn { width: 44px; height: 44px; font-size: 1.15rem; border-width: 1.5px; }
+.form-control.is-valid { border-color: var(--lm-hierba); }
