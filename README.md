@@ -209,13 +209,5 @@ Cada vez que se sube un cambio a la rama `main` de GitHub, **Vercel y Render vue
 
 ---
 
-## 👥 Integrantes — Grupo 1
-
-| Nombre | Rol |
-|---|---|
-| Ederson Chunga | |
-| | |
-| | |
-
 *Curso: Desarrollo de Interfaces 2 — Evaluación final.*
 # La Mesa - Grupo 1
