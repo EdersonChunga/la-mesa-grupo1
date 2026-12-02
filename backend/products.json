@@ -1,0 +1,112 @@
+{
+  "products": [
+    {
+      "id": "8810f518d4e3bd5e443cc39b2ecb9651",
+      "title": "Producto8",
+      "description": "Medias de lana de invierno",
+      "category": "Ropa",
+      "price": "18.02",
+      "discount": "0.99",
+      "rating": "1",
+      "stock": "10",
+      "brand": "Invierno",
+      "weight": "100"
+    },
+    {
+      "id": "93747e2b6728ca414c399019d42fc679",
+      "title": "Audifonos",
+      "description": "Audífonos con cable High Fidelity 500Hz",
+      "category": "Electrónica",
+      "price": "25",
+      "discount": "0.20",
+      "rating": "4",
+      "stock": "20",
+      "brand": "Sony",
+      "weight": "100"
+    },
+    {
+      "id": "8c4fd2dd67a064bf0f271776e6b3d7c3",
+      "title": "Teclado gamer",
+      "description": "Mecánico blanco sin luces",
+      "category": "Electrónica",
+      "price": "100",
+      "discount": "0.1",
+      "rating": "3",
+      "stock": "200",
+      "brand": "Samsung",
+      "weight": "200"
+    },
+    {
+      "id": "f56ff003acf4f208bb332c8d2a28c2bf",
+      "title": "Producto7",
+      "description": "Medias de color salmón",
+      "category": "Ropa",
+      "price": "15.99",
+      "discount": "0.1",
+      "rating": "1",
+      "stock": "10",
+      "brand": "aaa",
+      "weight": "200"
+    },
+    {
+      "id": "aef0f72a207bf236a8774006948fd9bd",
+      "title": "Producto6",
+      "description": "Cafarena roja de algodón",
+      "category": "Ropa",
+      "price": "49.91",
+      "discount": "0.05",
+      "rating": "5",
+      "stock": "10",
+      "brand": "Chiemsee",
+      "weight": "350"
+    },
+    {
+      "id": "67b3b48b6ad4c53b3e5cb857cc15d5d8",
+      "title": "Producto4",
+      "description": "Suéter naranja con mangas azules",
+      "category": "Ropa",
+      "price": "60.5",
+      "discount": "0.05",
+      "rating": "5",
+      "stock": "10",
+      "brand": "Basement",
+      "weight": "200"
+    },
+    {
+      "id": "0875489e17d497403de3f0aed1f99e4b",
+      "title": "Producto3",
+      "description": "Abrigo de invierno marrón",
+      "category": "Ropa",
+      "price": "34.5",
+      "discount": "0.05",
+      "rating": "5",
+      "stock": "10",
+      "brand": "Hungtington",
+      "weight": "400"
+    },
+    {
+      "id": "bdc5c376da37045800c45c13b76051b8",
+      "title": "Producto2",
+      "description": "Pantalón verde polar a cuadros. Es muy verde",
+      "category": "Ropa",
+      "price": "14.5",
+      "discount": "0.05",
+      "rating": "3",
+      "stock": "10",
+      "brand": "Hungtington",
+      "weight": "100"
+    },
+    {
+      "id": "469ab0413caf6541103028a059b871fa",
+      "title": "Producto1",
+      "description": "Camisa blanca de verano",
+      "category": "Ropa",
+      "price": "24.5",
+      "discount": "0.05",
+      "rating": "4",
+      "stock": "20",
+      "brand": "Lacroix",
+      "weight": "200"
+    }
+  ]
+}

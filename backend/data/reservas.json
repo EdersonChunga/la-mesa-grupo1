@@ -1,0 +1,4612 @@
+{
+  "reservas": [
+    {
+      "id": "1c392d74-553a-4cad-b584-1df603e8049c",
+      "codigo": "RSV-8252",
+      "fecha": "2026-12-17",
+      "hora": "20:00",
+      "personas": 2,
+      "mesaId": "5",
+      "cliente": {
+        "nombre": "Ederson Chunga",
+        "telefono": "954254123",
+        "correo": "eder@gmail.com"
+      },
+      "comentario": "sasas",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": "743144e3-2366-4b19-acbe-65075383499e",
+      "creadaEn": "2026-12-02T15:13:57.940Z",
+      "actualizadaEn": "2026-12-02T15:13:57.940Z"
+    },
+    {
+      "id": "5c5b9407-a28a-4ff4-b309-59267622f6d7",
+      "codigo": "RSV-9691",
+      "fecha": "2026-12-17",
+      "hora": "20:00",
+      "personas": 2,
+      "mesaId": "3",
+      "cliente": {
+        "nombre": "Ana Pérez",
+        "telefono": "954254123",
+        "correo": "ana@correo.com"
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": "42c38f4d-6d6f-4aa7-b216-1e5cd3ce416d",
+      "creadaEn": "2026-12-02T15:10:01.016Z",
+      "actualizadaEn": "2026-12-02T15:10:01.016Z"
+    },
+    {
+      "id": "9a3009e1-3fd0-43d0-81f4-0b052a06a003",
+      "codigo": "RSV-7442",
+      "fecha": "2026-12-17",
+      "hora": "20:00",
+      "personas": 2,
+      "mesaId": "2",
+      "cliente": {
+        "nombre": "Ana Pérez",
+        "telefono": "954254123",
+        "correo": "ana@correo.com"
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": "42c38f4d-6d6f-4aa7-b216-1e5cd3ce416d",
+      "creadaEn": "2026-12-02T15:09:12.960Z",
+      "actualizadaEn": "2026-12-02T15:09:12.960Z"
+    },
+    {
+      "id": "7e5d4c72-7bec-40c4-8334-1cc5e819bc69",
+      "codigo": "RSV-4777",
+      "fecha": "2026-12-17",
+      "hora": "20:00",
+      "personas": 2,
+      "mesaId": "1",
+      "cliente": {
+        "nombre": "Ana Pérez",
+        "telefono": "954254123",
+        "correo": "ana@correo.com"
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": "42c38f4d-6d6f-4aa7-b216-1e5cd3ce416d",
+      "creadaEn": "2026-12-02T14:49:35.318Z",
+      "actualizadaEn": "2026-12-02T14:49:35.318Z"
+    },
+    {
+      "id": "5e4dc166-8742-4bbf-bf76-7522e9096fb8",
+      "codigo": "RSV-7865",
+      "fecha": "2026-12-17",
+      "hora": "12:30",
+      "personas": 2,
+      "mesaId": "1",
+      "cliente": {
+        "nombre": "Ana Pérez",
+        "telefono": "954254123",
+        "correo": "ana@correo.com"
+      },
+      "comentario": "Cumpleaños de mis nietos",
+      "estado": "cancelada",
+      "activo": false,
+      "origen": "web",
+      "userId": "42c38f4d-6d6f-4aa7-b216-1e5cd3ce416d",
+      "creadaEn": "2026-12-02T14:38:15.367Z",
+      "actualizadaEn": "2026-12-02T14:38:15.367Z",
+      "canceladaEn": "2026-12-02T15:15:11.065Z",
+      "canceladaPor": "admin"
+    },
+    {
+      "id": "afa373c2-7418-4b0d-9f0a-d1928ad7f9d9",
+      "codigo": "RSV-4801",
+      "fecha": "2026-11-23",
+      "hora": "12:30",
+      "personas": 4,
+      "mesaId": "3",
+      "cliente": {
+        "nombre": "Andrea Cruz",
+        "telefono": "989098378",
+        "correo": ""
+      },
+      "comentario": "Mesa cerca a la ventana",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "db9d349a-217d-4af7-9bd8-6239fcfb3a79",
+      "codigo": "RSV-4802",
+      "fecha": "2026-11-23",
+      "hora": "21:00",
+      "personas": 4,
+      "mesaId": "3",
+      "cliente": {
+        "nombre": "Lucía Paz",
+        "telefono": "970476851",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "da1c6002-f470-40f3-9203-80e092252191",
+      "codigo": "RSV-4803",
+      "fecha": "2026-11-23",
+      "hora": "19:00",
+      "personas": 3,
+      "mesaId": "5",
+      "cliente": {
+        "nombre": "Lucía Paz",
+        "telefono": "927022762",
+        "correo": ""
+      },
+      "comentario": "Cumpleaños",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "b4c8388e-42bf-4b5a-b6dd-aa33778d5f1a",
+      "codigo": "RSV-4804",
+      "fecha": "2026-11-23",
+      "hora": "20:30",
+      "personas": 3,
+      "mesaId": "5",
+      "cliente": {
+        "nombre": "Pedro Lara",
+        "telefono": "950108795",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "fb53068b-5890-4afe-8cca-fa3e7834a7b6",
+      "codigo": "RSV-4805",
+      "fecha": "2026-11-23",
+      "hora": "12:00",
+      "personas": 6,
+      "mesaId": "6",
+      "cliente": {
+        "nombre": "Rosa Vega",
+        "telefono": "993362267",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-12-02T15:00:45.714Z"
+    },
+    {
+      "id": "f19b6fc9-4802-4d7e-a976-7ad93c7561ea",
+      "codigo": "RSV-4806",
+      "fecha": "2026-11-23",
+      "hora": "21:30",
+      "personas": 6,
+      "mesaId": "6",
+      "cliente": {
+        "nombre": "Miguel Mena",
+        "telefono": "978300153",
+        "correo": ""
+      },
+      "comentario": "Silla para bebé",
+      "estado": "cancelada",
+      "activo": false,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z",
+      "canceladaEn": "2026-11-26T07:53:01.628Z",
+      "canceladaPor": "admin"
+    },
+    {
+      "id": "9abb1076-1585-4f3a-b715-94d0f42be4b0",
+      "codigo": "RSV-4807",
+      "fecha": "2026-11-23",
+      "hora": "12:00",
+      "personas": 5,
+      "mesaId": "8",
+      "cliente": {
+        "nombre": "Sofía Andía",
+        "telefono": "995966048",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "8a5ea67f-afc5-4d62-8b33-b45afe1611b2",
+      "codigo": "RSV-4808",
+      "fecha": "2026-11-23",
+      "hora": "13:30",
+      "personas": 6,
+      "mesaId": "8",
+      "cliente": {
+        "nombre": "Renzo Huamán",
+        "telefono": "949538194",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "14eb49a9-dc64-4842-8846-b4e87b464420",
+      "codigo": "RSV-4809",
+      "fecha": "2026-11-23",
+      "hora": "19:00",
+      "personas": 5,
+      "mesaId": "8",
+      "cliente": {
+        "nombre": "Jorge Salas",
+        "telefono": "987253857",
+        "correo": ""
+      },
+      "comentario": "Reunión de trabajo",
+      "estado": "pendiente",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "1390aae2-a7da-42c2-83d1-0300426b5a2c",
+      "codigo": "RSV-4810",
+      "fecha": "2026-11-24",
+      "hora": "12:30",
+      "personas": 4,
+      "mesaId": "3",
+      "cliente": {
+        "nombre": "Grupo Ríos",
+        "telefono": "971730709",
+        "correo": ""
+      },
+      "comentario": "Silla para bebé",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "893b161b-2d1d-476a-8d37-4ba224916b7d",
+      "codigo": "RSV-4811",
+      "fecha": "2026-11-24",
+      "hora": "14:00",
+      "personas": 3,
+      "mesaId": "3",
+      "cliente": {
+        "nombre": "Rosa Vega",
+        "telefono": "949701002",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "pendiente",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "2c979667-712d-4173-936e-0b27f80b7a76",
+      "codigo": "RSV-4812",
+      "fecha": "2026-11-24",
+      "hora": "21:30",
+      "personas": 6,
+      "mesaId": "6",
+      "cliente": {
+        "nombre": "Luis Gómez",
+        "telefono": "973636573",
+        "correo": ""
+      },
+      "comentario": "Silla para bebé",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "4cb57747-d5eb-4748-9973-8ac22438678b",
+      "codigo": "RSV-4813",
+      "fecha": "2026-11-24",
+      "hora": "14:30",
+      "personas": 6,
+      "mesaId": "7",
+      "cliente": {
+        "nombre": "Luis Gómez",
+        "telefono": "911890046",
+        "correo": ""
+      },
+      "comentario": "Mesa cerca a la ventana",
+      "estado": "pendiente",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "74b16dab-9a18-43b2-99a2-f8949036bed0",
+      "codigo": "RSV-4814",
+      "fecha": "2026-11-24",
+      "hora": "19:30",
+      "personas": 6,
+      "mesaId": "7",
+      "cliente": {
+        "nombre": "Lucía Paz",
+        "telefono": "935161265",
+        "correo": ""
+      },
+      "comentario": "Cumpleaños",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "446736de-7daa-446b-93c7-a987ee287e0a",
+      "codigo": "RSV-4815",
+      "fecha": "2026-11-24",
+      "hora": "14:00",
+      "personas": 6,
+      "mesaId": "8",
+      "cliente": {
+        "nombre": "Pedro Lara",
+        "telefono": "966160493",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "19bf3307-bbca-4cfc-8d1c-e55dda29caf1",
+      "codigo": "RSV-4816",
+      "fecha": "2026-11-24",
+      "hora": "19:30",
+      "personas": 6,
+      "mesaId": "8",
+      "cliente": {
+        "nombre": "Carlos Ruiz",
+        "telefono": "978065971",
+        "correo": ""
+      },
+      "comentario": "Cumpleaños",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "bed14be7-f2ca-4a8f-9a17-56e99647bb58",
+      "codigo": "RSV-4817",
+      "fecha": "2026-11-25",
+      "hora": "12:30",
+      "personas": 4,
+      "mesaId": "3",
+      "cliente": {
+        "nombre": "Paola Salazar",
+        "telefono": "916153935",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "e2aaa661-b01c-463c-9ba4-4c80e15520f8",
+      "codigo": "RSV-4818",
+      "fecha": "2026-11-25",
+      "hora": "19:30",
+      "personas": 3,
+      "mesaId": "3",
+      "cliente": {
+        "nombre": "Carlos Ruiz",
+        "telefono": "991545909",
+        "correo": ""
+      },
+      "comentario": "Mesa cerca a la ventana",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "ae9593bc-71f7-43cf-b7bc-f760102a7639",
+      "codigo": "RSV-4819",
+      "fecha": "2026-11-27",
+      "hora": "14:30",
+      "personas": 1,
+      "mesaId": "1",
+      "cliente": {
+        "nombre": "María Soto",
+        "telefono": "959944058",
+        "correo": ""
+      },
+      "comentario": "Silla para bebé",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "6ebd9ea3-1ff1-439f-ac14-e7b63abcef8b",
+      "codigo": "RSV-4820",
+      "fecha": "2026-11-27",
+      "hora": "19:30",
+      "personas": 2,
+      "mesaId": "1",
+      "cliente": {
+        "nombre": "Andrea Cruz",
+        "telefono": "989418980",
+        "correo": ""
+      },
+      "comentario": "Silla para bebé",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "18003c9e-030e-4d23-a54c-1c4467496db9",
+      "codigo": "RSV-4821",
+      "fecha": "2026-11-27",
+      "hora": "14:30",
+      "personas": 1,
+      "mesaId": "2",
+      "cliente": {
+        "nombre": "Pedro Lara",
+        "telefono": "925172453",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "7ac2ef3f-9bba-44e4-a8a4-1e172bf7ffaa",
+      "codigo": "RSV-4822",
+      "fecha": "2026-11-27",
+      "hora": "19:30",
+      "personas": 1,
+      "mesaId": "2",
+      "cliente": {
+        "nombre": "Óscar Tello",
+        "telefono": "913165895",
+        "correo": ""
+      },
+      "comentario": "Cumpleaños",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "1d69d755-2e20-41df-be11-68156800da54",
+      "codigo": "RSV-4823",
+      "fecha": "2026-11-27",
+      "hora": "12:00",
+      "personas": 3,
+      "mesaId": "3",
+      "cliente": {
+        "nombre": "Paola Salazar",
+        "telefono": "945586033",
+        "correo": ""
+      },
+      "comentario": "Aniversario",
+      "estado": "cancelada",
+      "activo": false,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z",
+      "canceladaEn": "2026-11-26T07:53:01.628Z",
+      "canceladaPor": "admin"
+    },
+    {
+      "id": "7602bf23-8821-42ef-8b4d-666c32203277",
+      "codigo": "RSV-4824",
+      "fecha": "2026-11-27",
+      "hora": "21:30",
+      "personas": 3,
+      "mesaId": "3",
+      "cliente": {
+        "nombre": "Paola Salazar",
+        "telefono": "917653549",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "f4a3ff49-62b3-4650-adf6-3a1a45e2024f",
+      "codigo": "RSV-4825",
+      "fecha": "2026-11-27",
+      "hora": "13:00",
+      "personas": 4,
+      "mesaId": "5",
+      "cliente": {
+        "nombre": "Luis Gómez",
+        "telefono": "976740354",
+        "correo": ""
+      },
+      "comentario": "Cumpleaños",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "e3e639ff-0e7d-4623-a19d-93d92b512c81",
+      "codigo": "RSV-4826",
+      "fecha": "2026-11-27",
+      "hora": "20:00",
+      "personas": 4,
+      "mesaId": "5",
+      "cliente": {
+        "nombre": "Carlos Ruiz",
+        "telefono": "945104166",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "3080320e-796b-49b6-b586-c02a3bb3e12d",
+      "codigo": "RSV-4827",
+      "fecha": "2026-11-27",
+      "hora": "13:00",
+      "personas": 6,
+      "mesaId": "7",
+      "cliente": {
+        "nombre": "Rosa Vega",
+        "telefono": "975918209",
+        "correo": ""
+      },
+      "comentario": "Cumpleaños",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "4ea6b3d0-deeb-4a11-a81c-0a80ec4c05dd",
+      "codigo": "RSV-4828",
+      "fecha": "2026-11-28",
+      "hora": "19:30",
+      "personas": 2,
+      "mesaId": "1",
+      "cliente": {
+        "nombre": "María Soto",
+        "telefono": "922061728",
+        "correo": ""
+      },
+      "comentario": "Silla para bebé",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "443e62b1-cf88-4122-9233-4404a4d16285",
+      "codigo": "RSV-4829",
+      "fecha": "2026-11-28",
+      "hora": "12:30",
+      "personas": 1,
+      "mesaId": "2",
+      "cliente": {
+        "nombre": "Pedro Lara",
+        "telefono": "965731866",
+        "correo": ""
+      },
+      "comentario": "Aniversario",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "809319b0-a1f4-4cd3-90ba-4daa3f5b3630",
+      "codigo": "RSV-4830",
+      "fecha": "2026-11-28",
+      "hora": "14:00",
+      "personas": 1,
+      "mesaId": "2",
+      "cliente": {
+        "nombre": "Pedro Lara",
+        "telefono": "996549381",
+        "correo": ""
+      },
+      "comentario": "Mesa cerca a la ventana",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "cf0a8f38-db57-44c9-83db-42cf16cf1617",
+      "codigo": "RSV-4831",
+      "fecha": "2026-11-28",
+      "hora": "19:30",
+      "personas": 2,
+      "mesaId": "2",
+      "cliente": {
+        "nombre": "Miguel Mena",
+        "telefono": "945121527",
+        "correo": ""
+      },
+      "comentario": "Aniversario",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "9dba71ee-cf4c-46c3-a988-3dfc1c03586f",
+      "codigo": "RSV-4832",
+      "fecha": "2026-11-28",
+      "hora": "21:00",
+      "personas": 2,
+      "mesaId": "2",
+      "cliente": {
+        "nombre": "Miguel Mena",
+        "telefono": "917837191",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "3f804d54-a1ee-4394-a2d3-e056adb77ded",
+      "codigo": "RSV-4833",
+      "fecha": "2026-11-28",
+      "hora": "14:30",
+      "personas": 4,
+      "mesaId": "3",
+      "cliente": {
+        "nombre": "Renzo Huamán",
+        "telefono": "917757330",
+        "correo": ""
+      },
+      "comentario": "Reunión de trabajo",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "7923fb29-b7f4-47fe-a39e-3b506d84dca9",
+      "codigo": "RSV-4834",
+      "fecha": "2026-11-28",
+      "hora": "19:30",
+      "personas": 4,
+      "mesaId": "3",
+      "cliente": {
+        "nombre": "Luis Gómez",
+        "telefono": "941213734",
+        "correo": ""
+      },
+      "comentario": "Reunión de trabajo",
+      "estado": "pendiente",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "afbae718-2e81-4d46-bbf4-c184583f4fd0",
+      "codigo": "RSV-4835",
+      "fecha": "2026-11-28",
+      "hora": "12:00",
+      "personas": 4,
+      "mesaId": "5",
+      "cliente": {
+        "nombre": "Pedro Lara",
+        "telefono": "937800539",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "11aca0b7-e210-40df-8644-c7bde7e7f881",
+      "codigo": "RSV-4836",
+      "fecha": "2026-11-28",
+      "hora": "13:30",
+      "personas": 3,
+      "mesaId": "5",
+      "cliente": {
+        "nombre": "Miguel Mena",
+        "telefono": "954219906",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "ae65b9c7-badc-4ed4-b75a-aa51bee6ae52",
+      "codigo": "RSV-4837",
+      "fecha": "2026-11-28",
+      "hora": "19:00",
+      "personas": 3,
+      "mesaId": "5",
+      "cliente": {
+        "nombre": "Luis Gómez",
+        "telefono": "918949459",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "a18404d2-5cc6-4903-883b-c37e2d4f5e57",
+      "codigo": "RSV-4838",
+      "fecha": "2026-11-28",
+      "hora": "20:30",
+      "personas": 3,
+      "mesaId": "5",
+      "cliente": {
+        "nombre": "Óscar Tello",
+        "telefono": "925044752",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "pendiente",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "33f1eb35-662c-440d-9b3e-579b0bf18260",
+      "codigo": "RSV-4839",
+      "fecha": "2026-11-28",
+      "hora": "12:00",
+      "personas": 6,
+      "mesaId": "6",
+      "cliente": {
+        "nombre": "Paola Salazar",
+        "telefono": "937881558",
+        "correo": ""
+      },
+      "comentario": "Mesa cerca a la ventana",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "d88a17e5-b56d-40b7-8b70-79a57193cb7d",
+      "codigo": "RSV-4840",
+      "fecha": "2026-11-28",
+      "hora": "21:30",
+      "personas": 5,
+      "mesaId": "6",
+      "cliente": {
+        "nombre": "Jorge Salas",
+        "telefono": "963606480",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "cancelada",
+      "activo": false,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z",
+      "canceladaEn": "2026-11-26T07:53:01.628Z",
+      "canceladaPor": "admin"
+    },
+    {
+      "id": "d2956a50-3209-4376-a1a4-d6a674eec30b",
+      "codigo": "RSV-4841",
+      "fecha": "2026-11-28",
+      "hora": "12:30",
+      "personas": 6,
+      "mesaId": "7",
+      "cliente": {
+        "nombre": "Rosa Vega",
+        "telefono": "933109953",
+        "correo": ""
+      },
+      "comentario": "Cumpleaños",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "ef490349-3bb2-4120-926e-597975439af1",
+      "codigo": "RSV-4842",
+      "fecha": "2026-11-28",
+      "hora": "19:30",
+      "personas": 6,
+      "mesaId": "7",
+      "cliente": {
+        "nombre": "Rosa Vega",
+        "telefono": "922946373",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "1c1701c6-b7e2-4039-ba31-1defaa3b3d59",
+      "codigo": "RSV-4843",
+      "fecha": "2026-11-28",
+      "hora": "21:00",
+      "personas": 6,
+      "mesaId": "7",
+      "cliente": {
+        "nombre": "María Soto",
+        "telefono": "938115740",
+        "correo": ""
+      },
+      "comentario": "Aniversario",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "9d35ec0d-2283-4abc-9cd5-74f0a16fb5cb",
+      "codigo": "RSV-4844",
+      "fecha": "2026-11-29",
+      "hora": "12:30",
+      "personas": 2,
+      "mesaId": "1",
+      "cliente": {
+        "nombre": "Lucía Paz",
+        "telefono": "980318672",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "ed6937d4-ce52-40b0-8d1f-394970bdb7b0",
+      "codigo": "RSV-4845",
+      "fecha": "2026-11-29",
+      "hora": "14:00",
+      "personas": 2,
+      "mesaId": "1",
+      "cliente": {
+        "nombre": "Renzo Huamán",
+        "telefono": "954677854",
+        "correo": ""
+      },
+      "comentario": "Cumpleaños",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "bbf69c16-9122-456a-921a-2baf3456a9ec",
+      "codigo": "RSV-4846",
+      "fecha": "2026-11-29",
+      "hora": "19:30",
+      "personas": 1,
+      "mesaId": "1",
+      "cliente": {
+        "nombre": "Grupo Ríos",
+        "telefono": "919291666",
+        "correo": ""
+      },
+      "comentario": "Cumpleaños",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "7b7b51fb-985b-4ae5-a37a-a345beece019",
+      "codigo": "RSV-4847",
+      "fecha": "2026-11-29",
+      "hora": "21:00",
+      "personas": 2,
+      "mesaId": "1",
+      "cliente": {
+        "nombre": "Jorge Salas",
+        "telefono": "950548996",
+        "correo": ""
+      },
+      "comentario": "Silla para bebé",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "26e7c0c9-5271-4c8f-99bb-be74bfd8d7cf",
+      "codigo": "RSV-4848",
+      "fecha": "2026-11-29",
+      "hora": "13:00",
+      "personas": 1,
+      "mesaId": "2",
+      "cliente": {
+        "nombre": "Luis Gómez",
+        "telefono": "948594135",
+        "correo": ""
+      },
+      "comentario": "Silla para bebé",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "f3bb1325-a894-4e59-b12f-d0534ee7f565",
+      "codigo": "RSV-4849",
+      "fecha": "2026-11-29",
+      "hora": "14:30",
+      "personas": 4,
+      "mesaId": "3",
+      "cliente": {
+        "nombre": "Jorge Salas",
+        "telefono": "991537807",
+        "correo": ""
+      },
+      "comentario": "Silla para bebé",
+      "estado": "pendiente",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "134c5ac0-f713-4756-bc83-97044420431c",
+      "codigo": "RSV-4850",
+      "fecha": "2026-11-29",
+      "hora": "19:30",
+      "personas": 4,
+      "mesaId": "3",
+      "cliente": {
+        "nombre": "Valeria Quispe",
+        "telefono": "981637730",
+        "correo": ""
+      },
+      "comentario": "Mesa cerca a la ventana",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "5eb591bf-1464-4bbe-9c80-1d137f728fdb",
+      "codigo": "RSV-4851",
+      "fecha": "2026-11-29",
+      "hora": "12:00",
+      "personas": 4,
+      "mesaId": "5",
+      "cliente": {
+        "nombre": "Carlos Ruiz",
+        "telefono": "956766203",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "ea50c09f-0b34-42a6-8b3a-176976f247f5",
+      "codigo": "RSV-4852",
+      "fecha": "2026-11-29",
+      "hora": "13:30",
+      "personas": 4,
+      "mesaId": "5",
+      "cliente": {
+        "nombre": "Grupo Ríos",
+        "telefono": "995384644",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "661c5e0e-8e2f-4ad5-a53e-8ca7a5ae6380",
+      "codigo": "RSV-4853",
+      "fecha": "2026-11-29",
+      "hora": "19:00",
+      "personas": 4,
+      "mesaId": "5",
+      "cliente": {
+        "nombre": "Renzo Huamán",
+        "telefono": "922035493",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "dc12231f-a43f-4dfe-a87b-8b60a88d2299",
+      "codigo": "RSV-4854",
+      "fecha": "2026-11-29",
+      "hora": "20:30",
+      "personas": 4,
+      "mesaId": "5",
+      "cliente": {
+        "nombre": "Luis Gómez",
+        "telefono": "926440972",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "pendiente",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "ac73add0-5dd2-445c-9dbe-4bcd45afa24b",
+      "codigo": "RSV-4855",
+      "fecha": "2026-11-29",
+      "hora": "12:30",
+      "personas": 6,
+      "mesaId": "6",
+      "cliente": {
+        "nombre": "Miguel Mena",
+        "telefono": "932819444",
+        "correo": ""
+      },
+      "comentario": "Cumpleaños",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "e9dff378-1001-456a-b46e-77b8e32e76f1",
+      "codigo": "RSV-4856",
+      "fecha": "2026-11-29",
+      "hora": "14:00",
+      "personas": 5,
+      "mesaId": "6",
+      "cliente": {
+        "nombre": "Miguel Mena",
+        "telefono": "972410107",
+        "correo": ""
+      },
+      "comentario": "Reunión de trabajo",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "5601ecd8-adeb-4c58-8bd8-1324de58f528",
+      "codigo": "RSV-4857",
+      "fecha": "2026-11-29",
+      "hora": "19:30",
+      "personas": 6,
+      "mesaId": "6",
+      "cliente": {
+        "nombre": "Diego Rojas",
+        "telefono": "921699845",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "cancelada",
+      "activo": false,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z",
+      "canceladaEn": "2026-11-26T07:53:01.628Z",
+      "canceladaPor": "admin"
+    },
+    {
+      "id": "749991d9-f627-4766-a57d-5c2b3247cd33",
+      "codigo": "RSV-4858",
+      "fecha": "2026-11-29",
+      "hora": "21:00",
+      "personas": 5,
+      "mesaId": "6",
+      "cliente": {
+        "nombre": "Valeria Quispe",
+        "telefono": "990410878",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "e9b2a73d-073d-492c-ae4f-6cfa89a938e4",
+      "codigo": "RSV-4859",
+      "fecha": "2026-11-29",
+      "hora": "12:00",
+      "personas": 6,
+      "mesaId": "7",
+      "cliente": {
+        "nombre": "Carlos Ruiz",
+        "telefono": "938039351",
+        "correo": ""
+      },
+      "comentario": "Reunión de trabajo",
+      "estado": "pendiente",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "79b384fd-8fea-4508-bd0e-bd107548a630",
+      "codigo": "RSV-4860",
+      "fecha": "2026-11-29",
+      "hora": "21:30",
+      "personas": 5,
+      "mesaId": "7",
+      "cliente": {
+        "nombre": "Rosa Vega",
+        "telefono": "998602236",
+        "correo": ""
+      },
+      "comentario": "Aniversario",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "2f882e19-065a-44f1-ac63-28131c71aa10",
+      "codigo": "RSV-4861",
+      "fecha": "2026-11-29",
+      "hora": "20:00",
+      "personas": 5,
+      "mesaId": "8",
+      "cliente": {
+        "nombre": "Jorge Salas",
+        "telefono": "977518131",
+        "correo": ""
+      },
+      "comentario": "Aniversario",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "83592868-5367-4883-9a5f-02b17508ca38",
+      "codigo": "RSV-4862",
+      "fecha": "2026-11-30",
+      "hora": "21:30",
+      "personas": 2,
+      "mesaId": "2",
+      "cliente": {
+        "nombre": "Lucía Paz",
+        "telefono": "944040894",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "cfe28cfb-c741-42ec-b776-ede86964cf81",
+      "codigo": "RSV-4863",
+      "fecha": "2026-11-30",
+      "hora": "12:00",
+      "personas": 4,
+      "mesaId": "3",
+      "cliente": {
+        "nombre": "Pedro Lara",
+        "telefono": "953961033",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "0fa1f2f9-f57c-4951-a487-4e32e7e75b82",
+      "codigo": "RSV-4864",
+      "fecha": "2026-11-30",
+      "hora": "13:30",
+      "personas": 4,
+      "mesaId": "3",
+      "cliente": {
+        "nombre": "María Soto",
+        "telefono": "918528549",
+        "correo": ""
+      },
+      "comentario": "Mesa cerca a la ventana",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "1121f4ed-9e3c-402d-965e-4bd821780082",
+      "codigo": "RSV-4865",
+      "fecha": "2026-11-30",
+      "hora": "19:00",
+      "personas": 3,
+      "mesaId": "3",
+      "cliente": {
+        "nombre": "Miguel Mena",
+        "telefono": "995850693",
+        "correo": ""
+      },
+      "comentario": "Cumpleaños",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "54b9639d-44ef-42c3-85c8-97db3d399fcb",
+      "codigo": "RSV-4866",
+      "fecha": "2026-11-30",
+      "hora": "20:30",
+      "personas": 3,
+      "mesaId": "3",
+      "cliente": {
+        "nombre": "Paola Salazar",
+        "telefono": "932316357",
+        "correo": ""
+      },
+      "comentario": "Cumpleaños",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "f9b0e106-f8fd-47fc-a1b5-90c6d6a25271",
+      "codigo": "RSV-4867",
+      "fecha": "2026-12-01",
+      "hora": "20:30",
+      "personas": 5,
+      "mesaId": "6",
+      "cliente": {
+        "nombre": "Luis Gómez",
+        "telefono": "935114583",
+        "correo": ""
+      },
+      "comentario": "Silla para bebé",
+      "estado": "pendiente",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "4d16bc0c-4200-436b-80ef-0380623398c6",
+      "codigo": "RSV-4868",
+      "fecha": "2026-12-01",
+      "hora": "12:00",
+      "personas": 5,
+      "mesaId": "7",
+      "cliente": {
+        "nombre": "María Soto",
+        "telefono": "982743054",
+        "correo": ""
+      },
+      "comentario": "Aniversario",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "70976171-4b7c-4e07-a70a-240ad55cb092",
+      "codigo": "RSV-4869",
+      "fecha": "2026-12-01",
+      "hora": "12:00",
+      "personas": 5,
+      "mesaId": "8",
+      "cliente": {
+        "nombre": "Pedro Lara",
+        "telefono": "970223764",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "038e45d7-9b82-47ff-8a2d-45298e0d3feb",
+      "codigo": "RSV-4870",
+      "fecha": "2026-12-01",
+      "hora": "21:30",
+      "personas": 6,
+      "mesaId": "8",
+      "cliente": {
+        "nombre": "Jorge Salas",
+        "telefono": "991110724",
+        "correo": ""
+      },
+      "comentario": "Mesa cerca a la ventana",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "f271421e-4f71-4469-a8c5-491597e4bb19",
+      "codigo": "RSV-4871",
+      "fecha": "2026-12-02",
+      "hora": "12:30",
+      "personas": 2,
+      "mesaId": "1",
+      "cliente": {
+        "nombre": "María Soto",
+        "telefono": "945822530",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "7ed74bc3-3cbc-4c1c-9632-8dddd38eeef9",
+      "codigo": "RSV-4872",
+      "fecha": "2026-12-02",
+      "hora": "14:00",
+      "personas": 2,
+      "mesaId": "1",
+      "cliente": {
+        "nombre": "Óscar Tello",
+        "telefono": "946339119",
+        "correo": ""
+      },
+      "comentario": "Silla para bebé",
+      "estado": "pendiente",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "20ca4322-8d84-470c-ba17-b236608fc445",
+      "codigo": "RSV-4873",
+      "fecha": "2026-12-02",
+      "hora": "19:30",
+      "personas": 2,
+      "mesaId": "1",
+      "cliente": {
+        "nombre": "Óscar Tello",
+        "telefono": "984332560",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "a76b5fc5-bdbb-4667-bc15-ff0338688ebe",
+      "codigo": "RSV-4874",
+      "fecha": "2026-12-02",
+      "hora": "14:30",
+      "personas": 3,
+      "mesaId": "3",
+      "cliente": {
+        "nombre": "Pedro Lara",
+        "telefono": "947221064",
+        "correo": ""
+      },
+      "comentario": "Aniversario",
+      "estado": "cancelada",
+      "activo": false,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z",
+      "canceladaEn": "2026-11-26T07:53:01.628Z",
+      "canceladaPor": "admin"
+    },
+    {
+      "id": "cef87240-74b7-475e-ad07-baa8b17bef58",
+      "codigo": "RSV-4875",
+      "fecha": "2026-12-02",
+      "hora": "12:00",
+      "personas": 3,
+      "mesaId": "5",
+      "cliente": {
+        "nombre": "Paola Salazar",
+        "telefono": "997062884",
+        "correo": ""
+      },
+      "comentario": "Silla para bebé",
+      "estado": "pendiente",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "c69af5f3-cecd-4e79-bba7-863da489be1c",
+      "codigo": "RSV-4876",
+      "fecha": "2026-12-02",
+      "hora": "14:00",
+      "personas": 5,
+      "mesaId": "6",
+      "cliente": {
+        "nombre": "Renzo Huamán",
+        "telefono": "936270833",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "933cc47c-6b17-4f06-b2ba-fdf0c2a26977",
+      "codigo": "RSV-4877",
+      "fecha": "2026-12-03",
+      "hora": "13:00",
+      "personas": 4,
+      "mesaId": "3",
+      "cliente": {
+        "nombre": "Renzo Huamán",
+        "telefono": "973402777",
+        "correo": ""
+      },
+      "comentario": "Mesa cerca a la ventana",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "0845199f-1a14-4102-908b-96bb787c6e29",
+      "codigo": "RSV-4878",
+      "fecha": "2026-12-03",
+      "hora": "14:30",
+      "personas": 4,
+      "mesaId": "5",
+      "cliente": {
+        "nombre": "Miguel Mena",
+        "telefono": "950050153",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "41a5e499-f3e8-40b6-94d1-4d6d3cfab973",
+      "codigo": "RSV-4879",
+      "fecha": "2026-12-03",
+      "hora": "19:30",
+      "personas": 3,
+      "mesaId": "5",
+      "cliente": {
+        "nombre": "Óscar Tello",
+        "telefono": "993853779",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "pendiente",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "5410d735-d40e-406f-9714-720c62a407f7",
+      "codigo": "RSV-4880",
+      "fecha": "2026-12-03",
+      "hora": "12:00",
+      "personas": 6,
+      "mesaId": "6",
+      "cliente": {
+        "nombre": "Valeria Quispe",
+        "telefono": "952315585",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "pendiente",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "1825f587-f298-4b52-bd0f-d9f35ffea6be",
+      "codigo": "RSV-4881",
+      "fecha": "2026-12-03",
+      "hora": "13:30",
+      "personas": 6,
+      "mesaId": "6",
+      "cliente": {
+        "nombre": "Rosa Vega",
+        "telefono": "965748841",
+        "correo": ""
+      },
+      "comentario": "Mesa cerca a la ventana",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "ab6d5ee8-ef20-41cf-9168-9fbcb3bd9817",
+      "codigo": "RSV-4882",
+      "fecha": "2026-12-03",
+      "hora": "19:00",
+      "personas": 6,
+      "mesaId": "6",
+      "cliente": {
+        "nombre": "Valeria Quispe",
+        "telefono": "931658950",
+        "correo": ""
+      },
+      "comentario": "Mesa cerca a la ventana",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "b4e82132-2206-4775-86ae-935e3ff6a3f3",
+      "codigo": "RSV-4883",
+      "fecha": "2026-12-03",
+      "hora": "20:30",
+      "personas": 6,
+      "mesaId": "6",
+      "cliente": {
+        "nombre": "Grupo Ríos",
+        "telefono": "933101465",
+        "correo": ""
+      },
+      "comentario": "Mesa cerca a la ventana",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "0c6f0bb7-4064-48dd-8984-e035ddf7593a",
+      "codigo": "RSV-4884",
+      "fecha": "2026-12-03",
+      "hora": "14:00",
+      "personas": 6,
+      "mesaId": "7",
+      "cliente": {
+        "nombre": "Pedro Lara",
+        "telefono": "975258101",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "pendiente",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "7787fb30-506f-494b-b3da-1101472e8599",
+      "codigo": "RSV-4885",
+      "fecha": "2026-12-03",
+      "hora": "21:30",
+      "personas": 5,
+      "mesaId": "8",
+      "cliente": {
+        "nombre": "Paola Salazar",
+        "telefono": "975012730",
+        "correo": ""
+      },
+      "comentario": "Reunión de trabajo",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "1ffd7b38-5792-4cbc-90b6-ce2a21d35a0b",
+      "codigo": "RSV-4886",
+      "fecha": "2026-12-04",
+      "hora": "13:30",
+      "personas": 2,
+      "mesaId": "1",
+      "cliente": {
+        "nombre": "Rosa Vega",
+        "telefono": "939854552",
+        "correo": ""
+      },
+      "comentario": "Mesa cerca a la ventana",
+      "estado": "pendiente",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "ef2583a9-bf76-44cb-84e8-d7fa1d04e4c9",
+      "codigo": "RSV-4887",
+      "fecha": "2026-12-04",
+      "hora": "19:00",
+      "personas": 1,
+      "mesaId": "1",
+      "cliente": {
+        "nombre": "Carlos Ruiz",
+        "telefono": "932477623",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "912e882f-cdc5-4c75-9317-ccb40f56a91a",
+      "codigo": "RSV-4888",
+      "fecha": "2026-12-04",
+      "hora": "20:30",
+      "personas": 1,
+      "mesaId": "1",
+      "cliente": {
+        "nombre": "Pedro Lara",
+        "telefono": "994521989",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "af858d5e-59a2-4349-bb69-06385a2fef9c",
+      "codigo": "RSV-4889",
+      "fecha": "2026-12-04",
+      "hora": "12:00",
+      "personas": 2,
+      "mesaId": "2",
+      "cliente": {
+        "nombre": "Pedro Lara",
+        "telefono": "972150462",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "4328995f-5583-4b6a-8d77-80b82a9ddc22",
+      "codigo": "RSV-4890",
+      "fecha": "2026-12-04",
+      "hora": "20:30",
+      "personas": 2,
+      "mesaId": "2",
+      "cliente": {
+        "nombre": "María Soto",
+        "telefono": "992903934",
+        "correo": ""
+      },
+      "comentario": "Aniversario",
+      "estado": "pendiente",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "c5de4070-14c5-4451-972b-9a94a7e26f4a",
+      "codigo": "RSV-4891",
+      "fecha": "2026-12-04",
+      "hora": "13:00",
+      "personas": 4,
+      "mesaId": "3",
+      "cliente": {
+        "nombre": "Grupo Ríos",
+        "telefono": "989282406",
+        "correo": ""
+      },
+      "comentario": "Mesa cerca a la ventana",
+      "estado": "cancelada",
+      "activo": false,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z",
+      "canceladaEn": "2026-11-26T07:53:01.628Z",
+      "canceladaPor": "admin"
+    },
+    {
+      "id": "d129fb7c-5ba7-4375-b5bc-bf28ff52c817",
+      "codigo": "RSV-4892",
+      "fecha": "2026-12-04",
+      "hora": "20:00",
+      "personas": 4,
+      "mesaId": "3",
+      "cliente": {
+        "nombre": "Luis Gómez",
+        "telefono": "987761959",
+        "correo": ""
+      },
+      "comentario": "Cumpleaños",
+      "estado": "pendiente",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "e79ae746-df93-4a5f-a965-a88d83ef403b",
+      "codigo": "RSV-4893",
+      "fecha": "2026-12-04",
+      "hora": "12:00",
+      "personas": 5,
+      "mesaId": "8",
+      "cliente": {
+        "nombre": "Andrea Cruz",
+        "telefono": "911405478",
+        "correo": ""
+      },
+      "comentario": "Cumpleaños",
+      "estado": "pendiente",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "b42eabe3-d9cf-4afb-9a8f-31f6d133df61",
+      "codigo": "RSV-4894",
+      "fecha": "2026-12-04",
+      "hora": "21:30",
+      "personas": 5,
+      "mesaId": "8",
+      "cliente": {
+        "nombre": "Luis Gómez",
+        "telefono": "979306326",
+        "correo": ""
+      },
+      "comentario": "Silla para bebé",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "5ba74f2e-1709-41fc-9617-1f63abfdf013",
+      "codigo": "RSV-4895",
+      "fecha": "2026-12-05",
+      "hora": "12:30",
+      "personas": 1,
+      "mesaId": "1",
+      "cliente": {
+        "nombre": "Grupo Ríos",
+        "telefono": "916405864",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "f93b38e3-e265-4ac8-9e50-5e68e9b181bc",
+      "codigo": "RSV-4896",
+      "fecha": "2026-12-05",
+      "hora": "14:00",
+      "personas": 2,
+      "mesaId": "1",
+      "cliente": {
+        "nombre": "Andrea Cruz",
+        "telefono": "940620755",
+        "correo": ""
+      },
+      "comentario": "Silla para bebé",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "0767188a-808b-4408-9774-7724c11a9788",
+      "codigo": "RSV-4897",
+      "fecha": "2026-12-05",
+      "hora": "19:30",
+      "personas": 2,
+      "mesaId": "1",
+      "cliente": {
+        "nombre": "Paola Salazar",
+        "telefono": "970090277",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "b15700e2-baa9-49f5-9dee-dd0bd7f64ebb",
+      "codigo": "RSV-4898",
+      "fecha": "2026-12-05",
+      "hora": "21:00",
+      "personas": 1,
+      "mesaId": "1",
+      "cliente": {
+        "nombre": "Rosa Vega",
+        "telefono": "991758872",
+        "correo": ""
+      },
+      "comentario": "Mesa cerca a la ventana",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "c3faf7e3-5873-451d-8f4c-a7c6e630a8e1",
+      "codigo": "RSV-4899",
+      "fecha": "2026-12-05",
+      "hora": "12:30",
+      "personas": 1,
+      "mesaId": "2",
+      "cliente": {
+        "nombre": "Jorge Salas",
+        "telefono": "999237653",
+        "correo": ""
+      },
+      "comentario": "Cumpleaños",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "56fcec84-efab-4af3-8734-5eeb7a8a6e94",
+      "codigo": "RSV-4900",
+      "fecha": "2026-12-05",
+      "hora": "14:00",
+      "personas": 1,
+      "mesaId": "2",
+      "cliente": {
+        "nombre": "Miguel Mena",
+        "telefono": "912804398",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "ff37ed5a-ab20-495e-bb65-ba3dae76847f",
+      "codigo": "RSV-4901",
+      "fecha": "2026-12-05",
+      "hora": "19:30",
+      "personas": 1,
+      "mesaId": "2",
+      "cliente": {
+        "nombre": "Grupo Ríos",
+        "telefono": "919403549",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "e6b676cc-bcd7-41b1-8b26-a4e75f24d89d",
+      "codigo": "RSV-4902",
+      "fecha": "2026-12-05",
+      "hora": "21:00",
+      "personas": 1,
+      "mesaId": "2",
+      "cliente": {
+        "nombre": "Valeria Quispe",
+        "telefono": "972646218",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "aaceea79-09f9-4302-b570-59c86fb24208",
+      "codigo": "RSV-4903",
+      "fecha": "2026-12-05",
+      "hora": "12:30",
+      "personas": 4,
+      "mesaId": "3",
+      "cliente": {
+        "nombre": "Diego Rojas",
+        "telefono": "982810184",
+        "correo": ""
+      },
+      "comentario": "Silla para bebé",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "7c5e795b-fc12-4081-b3d4-2cea2264ec60",
+      "codigo": "RSV-4904",
+      "fecha": "2026-12-05",
+      "hora": "14:00",
+      "personas": 4,
+      "mesaId": "3",
+      "cliente": {
+        "nombre": "Óscar Tello",
+        "telefono": "976839891",
+        "correo": ""
+      },
+      "comentario": "Silla para bebé",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "4ea213db-6c47-43b6-9ff6-b6911d622b0e",
+      "codigo": "RSV-4905",
+      "fecha": "2026-12-05",
+      "hora": "19:30",
+      "personas": 3,
+      "mesaId": "3",
+      "cliente": {
+        "nombre": "Pedro Lara",
+        "telefono": "958346450",
+        "correo": ""
+      },
+      "comentario": "Mesa cerca a la ventana",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "3672fcf4-63d3-4a4d-99a2-493162e85492",
+      "codigo": "RSV-4906",
+      "fecha": "2026-12-05",
+      "hora": "21:00",
+      "personas": 4,
+      "mesaId": "3",
+      "cliente": {
+        "nombre": "Lucía Paz",
+        "telefono": "917607638",
+        "correo": ""
+      },
+      "comentario": "Cumpleaños",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "3876e4ec-74d0-48c6-9a48-47fff77195fa",
+      "codigo": "RSV-4907",
+      "fecha": "2026-12-05",
+      "hora": "12:30",
+      "personas": 3,
+      "mesaId": "5",
+      "cliente": {
+        "nombre": "Miguel Mena",
+        "telefono": "991567900",
+        "correo": ""
+      },
+      "comentario": "Aniversario",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "44d64324-28a2-4747-8067-b94a5b6d29ab",
+      "codigo": "RSV-4908",
+      "fecha": "2026-12-05",
+      "hora": "14:00",
+      "personas": 4,
+      "mesaId": "5",
+      "cliente": {
+        "nombre": "Lucía Paz",
+        "telefono": "963838348",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "cancelada",
+      "activo": false,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z",
+      "canceladaEn": "2026-11-26T07:53:01.628Z",
+      "canceladaPor": "admin"
+    },
+    {
+      "id": "20938121-f3d9-4202-a777-517bc10f0bea",
+      "codigo": "RSV-4909",
+      "fecha": "2026-12-05",
+      "hora": "19:30",
+      "personas": 4,
+      "mesaId": "5",
+      "cliente": {
+        "nombre": "Renzo Huamán",
+        "telefono": "994696758",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "b8d1bb29-ef10-4769-a3ef-eed41f181a7d",
+      "codigo": "RSV-4910",
+      "fecha": "2026-12-05",
+      "hora": "21:00",
+      "personas": 4,
+      "mesaId": "5",
+      "cliente": {
+        "nombre": "Grupo Ríos",
+        "telefono": "971087576",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "e387a7ee-e274-4a5c-bec9-75f99561199e",
+      "codigo": "RSV-4911",
+      "fecha": "2026-12-05",
+      "hora": "12:30",
+      "personas": 5,
+      "mesaId": "6",
+      "cliente": {
+        "nombre": "Valeria Quispe",
+        "telefono": "996621912",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "a119563a-d278-4641-9a74-53389d97e7c4",
+      "codigo": "RSV-4912",
+      "fecha": "2026-12-05",
+      "hora": "14:00",
+      "personas": 5,
+      "mesaId": "6",
+      "cliente": {
+        "nombre": "Paola Salazar",
+        "telefono": "951577545",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "7b1f542f-c30d-46c9-9bc9-b7ff572a05e1",
+      "codigo": "RSV-4913",
+      "fecha": "2026-12-05",
+      "hora": "19:30",
+      "personas": 5,
+      "mesaId": "6",
+      "cliente": {
+        "nombre": "Paola Salazar",
+        "telefono": "922898919",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "97dc9c36-48b3-48a0-9d1e-32805bf1ddcd",
+      "codigo": "RSV-4914",
+      "fecha": "2026-12-05",
+      "hora": "21:00",
+      "personas": 5,
+      "mesaId": "6",
+      "cliente": {
+        "nombre": "Jorge Salas",
+        "telefono": "974197144",
+        "correo": ""
+      },
+      "comentario": "Silla para bebé",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "615fc51a-9308-4647-bbb3-29da9d70526d",
+      "codigo": "RSV-4915",
+      "fecha": "2026-12-05",
+      "hora": "12:30",
+      "personas": 5,
+      "mesaId": "7",
+      "cliente": {
+        "nombre": "Valeria Quispe",
+        "telefono": "975749999",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "413eaa0e-baa1-48ff-8325-37f6c293294b",
+      "codigo": "RSV-4916",
+      "fecha": "2026-12-05",
+      "hora": "14:00",
+      "personas": 6,
+      "mesaId": "7",
+      "cliente": {
+        "nombre": "Valeria Quispe",
+        "telefono": "944501928",
+        "correo": ""
+      },
+      "comentario": "Aniversario",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "aacce1e5-9fd1-404c-a784-870c31141e25",
+      "codigo": "RSV-4917",
+      "fecha": "2026-12-05",
+      "hora": "19:30",
+      "personas": 6,
+      "mesaId": "7",
+      "cliente": {
+        "nombre": "Paola Salazar",
+        "telefono": "994064042",
+        "correo": ""
+      },
+      "comentario": "Aniversario",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "dccaa687-d13b-42ba-b301-7935a55ca951",
+      "codigo": "RSV-4918",
+      "fecha": "2026-12-05",
+      "hora": "21:00",
+      "personas": 6,
+      "mesaId": "7",
+      "cliente": {
+        "nombre": "Andrea Cruz",
+        "telefono": "984714119",
+        "correo": ""
+      },
+      "comentario": "Mesa cerca a la ventana",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "4603894d-5ffa-4316-840b-2d6108ae035d",
+      "codigo": "RSV-4919",
+      "fecha": "2026-12-05",
+      "hora": "12:30",
+      "personas": 6,
+      "mesaId": "8",
+      "cliente": {
+        "nombre": "Paola Salazar",
+        "telefono": "953396604",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "9090914c-6da4-4eb2-b77a-d3bb96b0b4f5",
+      "codigo": "RSV-4920",
+      "fecha": "2026-12-05",
+      "hora": "14:00",
+      "personas": 5,
+      "mesaId": "8",
+      "cliente": {
+        "nombre": "Renzo Huamán",
+        "telefono": "973722607",
+        "correo": ""
+      },
+      "comentario": "Mesa cerca a la ventana",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "825e8fe5-4438-4a3d-abd9-ad400db7f18f",
+      "codigo": "RSV-4921",
+      "fecha": "2026-12-05",
+      "hora": "19:30",
+      "personas": 6,
+      "mesaId": "8",
+      "cliente": {
+        "nombre": "Jorge Salas",
+        "telefono": "985969906",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "0b9abdab-9ea3-4161-8104-a5aa6b80320a",
+      "codigo": "RSV-4922",
+      "fecha": "2026-12-05",
+      "hora": "21:00",
+      "personas": 6,
+      "mesaId": "8",
+      "cliente": {
+        "nombre": "Rosa Vega",
+        "telefono": "957082947",
+        "correo": ""
+      },
+      "comentario": "Reunión de trabajo",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "57fcb4c4-c450-46bd-ae31-f480017a8a18",
+      "codigo": "RSV-4923",
+      "fecha": "2026-12-06",
+      "hora": "12:00",
+      "personas": 2,
+      "mesaId": "1",
+      "cliente": {
+        "nombre": "Grupo Ríos",
+        "telefono": "915437885",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "pendiente",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "cb7c2a5e-c526-4193-a480-c6e77a775f8b",
+      "codigo": "RSV-4924",
+      "fecha": "2026-12-06",
+      "hora": "13:30",
+      "personas": 1,
+      "mesaId": "1",
+      "cliente": {
+        "nombre": "Grupo Ríos",
+        "telefono": "963060956",
+        "correo": ""
+      },
+      "comentario": "Aniversario",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "6e652a8b-b9ad-4ab6-a183-f98206ba02cf",
+      "codigo": "RSV-4925",
+      "fecha": "2026-12-06",
+      "hora": "20:30",
+      "personas": 2,
+      "mesaId": "1",
+      "cliente": {
+        "nombre": "Sofía Andía",
+        "telefono": "998638116",
+        "correo": ""
+      },
+      "comentario": "Cumpleaños",
+      "estado": "cancelada",
+      "activo": false,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z",
+      "canceladaEn": "2026-11-26T07:53:01.628Z",
+      "canceladaPor": "admin"
+    },
+    {
+      "id": "f527b1fc-0bbb-4cf0-95fb-ea1cc1c66598",
+      "codigo": "RSV-4926",
+      "fecha": "2026-12-06",
+      "hora": "13:00",
+      "personas": 2,
+      "mesaId": "2",
+      "cliente": {
+        "nombre": "Valeria Quispe",
+        "telefono": "956058255",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "f272a0df-f79c-43a8-8fdb-9fc1283161f0",
+      "codigo": "RSV-4927",
+      "fecha": "2026-12-06",
+      "hora": "20:00",
+      "personas": 2,
+      "mesaId": "2",
+      "cliente": {
+        "nombre": "Paola Salazar",
+        "telefono": "919792438",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "a4b8185a-cccf-4a61-8da4-33afd5d7572b",
+      "codigo": "RSV-4928",
+      "fecha": "2026-12-06",
+      "hora": "13:00",
+      "personas": 3,
+      "mesaId": "3",
+      "cliente": {
+        "nombre": "Pedro Lara",
+        "telefono": "993879242",
+        "correo": ""
+      },
+      "comentario": "Silla para bebé",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "2db1079c-41f1-44e6-bb3e-ba40ff0ac1ef",
+      "codigo": "RSV-4929",
+      "fecha": "2026-12-06",
+      "hora": "20:00",
+      "personas": 4,
+      "mesaId": "3",
+      "cliente": {
+        "nombre": "Miguel Mena",
+        "telefono": "973909721",
+        "correo": ""
+      },
+      "comentario": "Reunión de trabajo",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "40c1663e-aaca-4def-896e-3a49225f9abf",
+      "codigo": "RSV-4930",
+      "fecha": "2026-12-06",
+      "hora": "21:30",
+      "personas": 3,
+      "mesaId": "5",
+      "cliente": {
+        "nombre": "Lucía Paz",
+        "telefono": "981390431",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "1125b479-4d77-4681-abde-c1695ffb0dfc",
+      "codigo": "RSV-4931",
+      "fecha": "2026-12-06",
+      "hora": "20:00",
+      "personas": 5,
+      "mesaId": "6",
+      "cliente": {
+        "nombre": "Lucía Paz",
+        "telefono": "979889659",
+        "correo": ""
+      },
+      "comentario": "Reunión de trabajo",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "a207a0da-a4fe-4c10-83f1-129f3b13e58e",
+      "codigo": "RSV-4932",
+      "fecha": "2026-12-06",
+      "hora": "12:00",
+      "personas": 5,
+      "mesaId": "7",
+      "cliente": {
+        "nombre": "Pedro Lara",
+        "telefono": "911476466",
+        "correo": ""
+      },
+      "comentario": "Aniversario",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "c17dbbad-cc3b-45ad-8c00-92ebe76aca2f",
+      "codigo": "RSV-4933",
+      "fecha": "2026-12-06",
+      "hora": "21:30",
+      "personas": 6,
+      "mesaId": "7",
+      "cliente": {
+        "nombre": "María Soto",
+        "telefono": "920673610",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "pendiente",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "b16649ee-9cf6-4f9d-ad6b-36806318ab21",
+      "codigo": "RSV-4934",
+      "fecha": "2026-12-06",
+      "hora": "12:00",
+      "personas": 5,
+      "mesaId": "8",
+      "cliente": {
+        "nombre": "Miguel Mena",
+        "telefono": "958927082",
+        "correo": ""
+      },
+      "comentario": "Mesa cerca a la ventana",
+      "estado": "pendiente",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "4d93eda5-bbce-491d-830b-2da73ef3a656",
+      "codigo": "RSV-4935",
+      "fecha": "2026-12-07",
+      "hora": "12:00",
+      "personas": 1,
+      "mesaId": "1",
+      "cliente": {
+        "nombre": "María Soto",
+        "telefono": "983491125",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "b1b8fee4-1679-401e-a717-cf6605a01628",
+      "codigo": "RSV-4936",
+      "fecha": "2026-12-07",
+      "hora": "13:30",
+      "personas": 3,
+      "mesaId": "3",
+      "cliente": {
+        "nombre": "Valeria Quispe",
+        "telefono": "922134644",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "b8d4b47b-ef8c-4a6a-a384-b5de2977dcb5",
+      "codigo": "RSV-4937",
+      "fecha": "2026-12-07",
+      "hora": "20:30",
+      "personas": 4,
+      "mesaId": "3",
+      "cliente": {
+        "nombre": "Jorge Salas",
+        "telefono": "987896989",
+        "correo": ""
+      },
+      "comentario": "Cumpleaños",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "23d1ffc9-f1fd-43a8-9715-7b79d770ffaf",
+      "codigo": "RSV-4938",
+      "fecha": "2026-12-07",
+      "hora": "12:00",
+      "personas": 3,
+      "mesaId": "5",
+      "cliente": {
+        "nombre": "Óscar Tello",
+        "telefono": "943025462",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "57be34ce-585d-492c-95e5-a2c8f95806f1",
+      "codigo": "RSV-4939",
+      "fecha": "2026-12-07",
+      "hora": "13:30",
+      "personas": 3,
+      "mesaId": "5",
+      "cliente": {
+        "nombre": "Sofía Andía",
+        "telefono": "969421681",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "26ae0c30-3b85-4281-a6c3-04f5655fbbb2",
+      "codigo": "RSV-4940",
+      "fecha": "2026-12-07",
+      "hora": "19:00",
+      "personas": 3,
+      "mesaId": "5",
+      "cliente": {
+        "nombre": "Luis Gómez",
+        "telefono": "997183641",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "264b9298-36b3-4d3a-88af-0fb09a3789a6",
+      "codigo": "RSV-4941",
+      "fecha": "2026-12-07",
+      "hora": "20:30",
+      "personas": 4,
+      "mesaId": "5",
+      "cliente": {
+        "nombre": "Grupo Ríos",
+        "telefono": "926033564",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "590307e4-2170-43ee-93fe-86c7c87f0fd3",
+      "codigo": "RSV-4942",
+      "fecha": "2026-12-08",
+      "hora": "20:00",
+      "personas": 3,
+      "mesaId": "3",
+      "cliente": {
+        "nombre": "María Soto",
+        "telefono": "969789351",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "cancelada",
+      "activo": false,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z",
+      "canceladaEn": "2026-11-26T07:53:01.628Z",
+      "canceladaPor": "admin"
+    },
+    {
+      "id": "304fef69-ba29-423e-bebe-77bcd697e2f5",
+      "codigo": "RSV-4943",
+      "fecha": "2026-12-08",
+      "hora": "14:30",
+      "personas": 3,
+      "mesaId": "5",
+      "cliente": {
+        "nombre": "Pedro Lara",
+        "telefono": "915542824",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "e7db3f62-9185-4db0-90a8-1f034445fc79",
+      "codigo": "RSV-4944",
+      "fecha": "2026-12-08",
+      "hora": "19:30",
+      "personas": 4,
+      "mesaId": "5",
+      "cliente": {
+        "nombre": "Miguel Mena",
+        "telefono": "954647376",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.626Z",
+      "actualizadaEn": "2026-11-26T07:53:01.626Z"
+    },
+    {
+      "id": "c98e167d-2972-425c-a5e8-d04d291ef0f8",
+      "codigo": "RSV-4945",
+      "fecha": "2026-12-08",
+      "hora": "12:00",
+      "personas": 6,
+      "mesaId": "7",
+      "cliente": {
+        "nombre": "Rosa Vega",
+        "telefono": "953979937",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.627Z",
+      "actualizadaEn": "2026-11-26T07:53:01.627Z"
+    },
+    {
+      "id": "d0d5e342-c920-4af1-bdec-5d1e7e2504cb",
+      "codigo": "RSV-4946",
+      "fecha": "2026-12-08",
+      "hora": "12:30",
+      "personas": 5,
+      "mesaId": "8",
+      "cliente": {
+        "nombre": "Renzo Huamán",
+        "telefono": "966553240",
+        "correo": ""
+      },
+      "comentario": "Silla para bebé",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.627Z",
+      "actualizadaEn": "2026-11-26T07:53:01.627Z"
+    },
+    {
+      "id": "d1c80903-fdda-43e9-ba78-99b2b73f07cc",
+      "codigo": "RSV-4947",
+      "fecha": "2026-12-08",
+      "hora": "14:00",
+      "personas": 6,
+      "mesaId": "8",
+      "cliente": {
+        "nombre": "Diego Rojas",
+        "telefono": "941282792",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.627Z",
+      "actualizadaEn": "2026-11-26T07:53:01.627Z"
+    },
+    {
+      "id": "295a71ff-e1a0-4c94-96a1-b3c95081b3d9",
+      "codigo": "RSV-4948",
+      "fecha": "2026-12-08",
+      "hora": "19:30",
+      "personas": 5,
+      "mesaId": "8",
+      "cliente": {
+        "nombre": "Carlos Ruiz",
+        "telefono": "987378085",
+        "correo": ""
+      },
+      "comentario": "Aniversario",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.627Z",
+      "actualizadaEn": "2026-11-26T07:53:01.627Z"
+    },
+    {
+      "id": "5dac8132-f113-4910-bca0-ffbf72e08afb",
+      "codigo": "RSV-4949",
+      "fecha": "2026-12-09",
+      "hora": "14:30",
+      "personas": 2,
+      "mesaId": "1",
+      "cliente": {
+        "nombre": "Paola Salazar",
+        "telefono": "947729166",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.627Z",
+      "actualizadaEn": "2026-11-26T07:53:01.627Z"
+    },
+    {
+      "id": "99689f0d-550e-4091-be8e-0ceff2d26aff",
+      "codigo": "RSV-4950",
+      "fecha": "2026-12-09",
+      "hora": "12:00",
+      "personas": 1,
+      "mesaId": "2",
+      "cliente": {
+        "nombre": "Rosa Vega",
+        "telefono": "933543209",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.627Z",
+      "actualizadaEn": "2026-11-26T07:53:01.627Z"
+    },
+    {
+      "id": "633f00f6-98f8-4a08-b72c-ef9fe8e56c6e",
+      "codigo": "RSV-4951",
+      "fecha": "2026-12-09",
+      "hora": "13:30",
+      "personas": 2,
+      "mesaId": "2",
+      "cliente": {
+        "nombre": "Diego Rojas",
+        "telefono": "930263502",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.627Z",
+      "actualizadaEn": "2026-11-26T07:53:01.627Z"
+    },
+    {
+      "id": "3e7d92dd-2ed0-464c-94bd-f0e04bf0b230",
+      "codigo": "RSV-4952",
+      "fecha": "2026-12-09",
+      "hora": "19:00",
+      "personas": 1,
+      "mesaId": "2",
+      "cliente": {
+        "nombre": "Sofía Andía",
+        "telefono": "965571758",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "pendiente",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.627Z",
+      "actualizadaEn": "2026-11-26T07:53:01.627Z"
+    },
+    {
+      "id": "6951d1fe-5b99-4a38-a62a-49318fea036b",
+      "codigo": "RSV-4953",
+      "fecha": "2026-12-09",
+      "hora": "20:30",
+      "personas": 2,
+      "mesaId": "2",
+      "cliente": {
+        "nombre": "Lucía Paz",
+        "telefono": "945856866",
+        "correo": ""
+      },
+      "comentario": "Aniversario",
+      "estado": "pendiente",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.627Z",
+      "actualizadaEn": "2026-11-26T07:53:01.627Z"
+    },
+    {
+      "id": "8e2126c9-fdae-499a-a671-b51378980e0d",
+      "codigo": "RSV-4954",
+      "fecha": "2026-12-09",
+      "hora": "13:30",
+      "personas": 4,
+      "mesaId": "3",
+      "cliente": {
+        "nombre": "Carlos Ruiz",
+        "telefono": "965328317",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.627Z",
+      "actualizadaEn": "2026-11-26T07:53:01.627Z"
+    },
+    {
+      "id": "51a77ff1-7559-497e-8ae8-4088d59da3e5",
+      "codigo": "RSV-4955",
+      "fecha": "2026-12-09",
+      "hora": "20:30",
+      "personas": 3,
+      "mesaId": "3",
+      "cliente": {
+        "nombre": "Andrea Cruz",
+        "telefono": "982572144",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.627Z",
+      "actualizadaEn": "2026-11-26T07:53:01.627Z"
+    },
+    {
+      "id": "6a79f5e4-feda-4dd0-9441-b9b129908d88",
+      "codigo": "RSV-4956",
+      "fecha": "2026-12-09",
+      "hora": "19:30",
+      "personas": 6,
+      "mesaId": "6",
+      "cliente": {
+        "nombre": "Rosa Vega",
+        "telefono": "921128472",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.627Z",
+      "actualizadaEn": "2026-11-26T07:53:01.627Z"
+    },
+    {
+      "id": "22b972ae-92f9-48c1-9c99-9f0ca6d17f8a",
+      "codigo": "RSV-4957",
+      "fecha": "2026-12-09",
+      "hora": "12:30",
+      "personas": 6,
+      "mesaId": "7",
+      "cliente": {
+        "nombre": "Rosa Vega",
+        "telefono": "961256943",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "pendiente",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.627Z",
+      "actualizadaEn": "2026-11-26T07:53:01.627Z"
+    },
+    {
+      "id": "c1594966-faa9-46a3-8329-d7c854e0baac",
+      "codigo": "RSV-4958",
+      "fecha": "2026-12-09",
+      "hora": "13:00",
+      "personas": 6,
+      "mesaId": "8",
+      "cliente": {
+        "nombre": "María Soto",
+        "telefono": "956844906",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.627Z",
+      "actualizadaEn": "2026-11-26T07:53:01.627Z"
+    },
+    {
+      "id": "c0f14d0e-ff2e-4440-805d-9bd91df75cd0",
+      "codigo": "RSV-4959",
+      "fecha": "2026-12-09",
+      "hora": "20:00",
+      "personas": 6,
+      "mesaId": "8",
+      "cliente": {
+        "nombre": "Jorge Salas",
+        "telefono": "989074458",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "cancelada",
+      "activo": false,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.627Z",
+      "actualizadaEn": "2026-11-26T07:53:01.627Z",
+      "canceladaEn": "2026-11-26T07:53:01.628Z",
+      "canceladaPor": "admin"
+    },
+    {
+      "id": "a9b7c1d2-c360-4700-8b8b-d918e7180ae7",
+      "codigo": "RSV-4960",
+      "fecha": "2026-12-10",
+      "hora": "14:30",
+      "personas": 1,
+      "mesaId": "1",
+      "cliente": {
+        "nombre": "Diego Rojas",
+        "telefono": "988369597",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.627Z",
+      "actualizadaEn": "2026-11-26T07:53:01.627Z"
+    },
+    {
+      "id": "c8d27a2e-5a3f-49b8-9929-887ec7d8f9a8",
+      "codigo": "RSV-4961",
+      "fecha": "2026-12-10",
+      "hora": "13:00",
+      "personas": 2,
+      "mesaId": "2",
+      "cliente": {
+        "nombre": "Sofía Andía",
+        "telefono": "924368827",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.627Z",
+      "actualizadaEn": "2026-11-26T07:53:01.627Z"
+    },
+    {
+      "id": "15a51da0-44ac-4d95-92f6-9c3f8a91cff1",
+      "codigo": "RSV-4962",
+      "fecha": "2026-12-10",
+      "hora": "20:00",
+      "personas": 1,
+      "mesaId": "2",
+      "cliente": {
+        "nombre": "Paola Salazar",
+        "telefono": "998774304",
+        "correo": ""
+      },
+      "comentario": "Mesa cerca a la ventana",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "6bb24d9f-2bd9-46f5-b89f-971fa15a05ae",
+      "codigo": "RSV-4963",
+      "fecha": "2026-12-10",
+      "hora": "20:00",
+      "personas": 6,
+      "mesaId": "6",
+      "cliente": {
+        "nombre": "Diego Rojas",
+        "telefono": "966862267",
+        "correo": ""
+      },
+      "comentario": "Mesa cerca a la ventana",
+      "estado": "pendiente",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "a1373257-ad86-43b9-ad87-7faf0c72b361",
+      "codigo": "RSV-4964",
+      "fecha": "2026-12-11",
+      "hora": "12:00",
+      "personas": 1,
+      "mesaId": "1",
+      "cliente": {
+        "nombre": "Renzo Huamán",
+        "telefono": "954033178",
+        "correo": ""
+      },
+      "comentario": "Aniversario",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "fffe2ee5-705f-432d-b1ee-d17b797a26ec",
+      "codigo": "RSV-4965",
+      "fecha": "2026-12-11",
+      "hora": "13:30",
+      "personas": 1,
+      "mesaId": "1",
+      "cliente": {
+        "nombre": "Luis Gómez",
+        "telefono": "912744212",
+        "correo": ""
+      },
+      "comentario": "Aniversario",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "d26fb922-5b87-4eb7-ab1e-c9bdc4a4dc14",
+      "codigo": "RSV-4966",
+      "fecha": "2026-12-11",
+      "hora": "19:00",
+      "personas": 2,
+      "mesaId": "1",
+      "cliente": {
+        "nombre": "Lucía Paz",
+        "telefono": "967265431",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "82f47e03-c22e-4c0f-b4b6-04ecde29baa8",
+      "codigo": "RSV-4967",
+      "fecha": "2026-12-11",
+      "hora": "20:30",
+      "personas": 2,
+      "mesaId": "1",
+      "cliente": {
+        "nombre": "Lucía Paz",
+        "telefono": "910652391",
+        "correo": ""
+      },
+      "comentario": "Silla para bebé",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "24d3a7c1-196e-4dec-83e7-942a1aa2ca30",
+      "codigo": "RSV-4968",
+      "fecha": "2026-12-11",
+      "hora": "14:30",
+      "personas": 1,
+      "mesaId": "2",
+      "cliente": {
+        "nombre": "Luis Gómez",
+        "telefono": "932864197",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "90f9b73f-379e-43f1-ac38-84214eeb1e27",
+      "codigo": "RSV-4969",
+      "fecha": "2026-12-11",
+      "hora": "12:00",
+      "personas": 4,
+      "mesaId": "3",
+      "cliente": {
+        "nombre": "Óscar Tello",
+        "telefono": "981548610",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "bc5e30f6-6b49-4a74-be4e-6c8cc8c945fb",
+      "codigo": "RSV-4970",
+      "fecha": "2026-12-11",
+      "hora": "19:00",
+      "personas": 4,
+      "mesaId": "3",
+      "cliente": {
+        "nombre": "Renzo Huamán",
+        "telefono": "994162807",
+        "correo": ""
+      },
+      "comentario": "Reunión de trabajo",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "adee2e82-67c5-402a-838c-707bae686438",
+      "codigo": "RSV-4971",
+      "fecha": "2026-12-11",
+      "hora": "20:30",
+      "personas": 3,
+      "mesaId": "3",
+      "cliente": {
+        "nombre": "María Soto",
+        "telefono": "961762730",
+        "correo": ""
+      },
+      "comentario": "Mesa cerca a la ventana",
+      "estado": "pendiente",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "96f358d3-e52b-4a49-ad49-2eed8d716fbe",
+      "codigo": "RSV-4972",
+      "fecha": "2026-12-11",
+      "hora": "12:00",
+      "personas": 3,
+      "mesaId": "5",
+      "cliente": {
+        "nombre": "Paola Salazar",
+        "telefono": "959391203",
+        "correo": ""
+      },
+      "comentario": "Mesa cerca a la ventana",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "516138e6-3f84-4d92-bce7-b5b3549c9a68",
+      "codigo": "RSV-4973",
+      "fecha": "2026-12-11",
+      "hora": "13:30",
+      "personas": 3,
+      "mesaId": "5",
+      "cliente": {
+        "nombre": "Andrea Cruz",
+        "telefono": "975509644",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "988a7206-c2e0-4f13-b1a8-43c3fffb2959",
+      "codigo": "RSV-4974",
+      "fecha": "2026-12-11",
+      "hora": "19:00",
+      "personas": 4,
+      "mesaId": "5",
+      "cliente": {
+        "nombre": "Renzo Huamán",
+        "telefono": "969660493",
+        "correo": ""
+      },
+      "comentario": "Aniversario",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "bc1c2b15-b95a-4473-bd73-9cd22da84503",
+      "codigo": "RSV-4975",
+      "fecha": "2026-12-11",
+      "hora": "20:30",
+      "personas": 4,
+      "mesaId": "5",
+      "cliente": {
+        "nombre": "Valeria Quispe",
+        "telefono": "951565971",
+        "correo": ""
+      },
+      "comentario": "Aniversario",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "832075ff-032a-41e9-af4c-0a55a181e64d",
+      "codigo": "RSV-4976",
+      "fecha": "2026-12-11",
+      "hora": "12:00",
+      "personas": 6,
+      "mesaId": "6",
+      "cliente": {
+        "nombre": "Sofía Andía",
+        "telefono": "980444443",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "cancelada",
+      "activo": false,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z",
+      "canceladaEn": "2026-11-26T07:53:01.628Z",
+      "canceladaPor": "admin"
+    },
+    {
+      "id": "7c0bd7e7-9a34-4e72-9eea-3330196c6dee",
+      "codigo": "RSV-4977",
+      "fecha": "2026-12-11",
+      "hora": "21:30",
+      "personas": 5,
+      "mesaId": "6",
+      "cliente": {
+        "nombre": "Rosa Vega",
+        "telefono": "997535107",
+        "correo": ""
+      },
+      "comentario": "Cumpleaños",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "b7656a7e-5abd-4dcc-b547-bcffa8ae7fe5",
+      "codigo": "RSV-4978",
+      "fecha": "2026-12-11",
+      "hora": "12:00",
+      "personas": 6,
+      "mesaId": "8",
+      "cliente": {
+        "nombre": "Miguel Mena",
+        "telefono": "958395446",
+        "correo": ""
+      },
+      "comentario": "Mesa cerca a la ventana",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "d77deb81-5761-4763-8b0a-70a6adbe7849",
+      "codigo": "RSV-4979",
+      "fecha": "2026-12-11",
+      "hora": "21:30",
+      "personas": 6,
+      "mesaId": "8",
+      "cliente": {
+        "nombre": "Jorge Salas",
+        "telefono": "928287036",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "pendiente",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "b936cff9-e566-474d-a3ab-c42f8391dadf",
+      "codigo": "RSV-4980",
+      "fecha": "2026-12-12",
+      "hora": "12:30",
+      "personas": 1,
+      "mesaId": "2",
+      "cliente": {
+        "nombre": "Lucía Paz",
+        "telefono": "941045524",
+        "correo": ""
+      },
+      "comentario": "Mesa cerca a la ventana",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "0cd9b603-aa4b-453e-86e3-b15bdc5c4169",
+      "codigo": "RSV-4981",
+      "fecha": "2026-12-12",
+      "hora": "14:00",
+      "personas": 1,
+      "mesaId": "2",
+      "cliente": {
+        "nombre": "Lucía Paz",
+        "telefono": "953460261",
+        "correo": ""
+      },
+      "comentario": "Mesa cerca a la ventana",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "64e9d5f3-fc4a-408a-8451-fee4d230d58f",
+      "codigo": "RSV-4982",
+      "fecha": "2026-12-12",
+      "hora": "19:30",
+      "personas": 2,
+      "mesaId": "2",
+      "cliente": {
+        "nombre": "Renzo Huamán",
+        "telefono": "942796295",
+        "correo": ""
+      },
+      "comentario": "Mesa cerca a la ventana",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "08f7ef3d-6a3e-4ba7-a78c-903e81347db1",
+      "codigo": "RSV-4983",
+      "fecha": "2026-12-12",
+      "hora": "21:00",
+      "personas": 2,
+      "mesaId": "2",
+      "cliente": {
+        "nombre": "Miguel Mena",
+        "telefono": "945442515",
+        "correo": ""
+      },
+      "comentario": "Reunión de trabajo",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "793213bb-37f3-4e14-abfb-079e52cb5366",
+      "codigo": "RSV-4984",
+      "fecha": "2026-12-12",
+      "hora": "14:30",
+      "personas": 4,
+      "mesaId": "3",
+      "cliente": {
+        "nombre": "Jorge Salas",
+        "telefono": "970987653",
+        "correo": ""
+      },
+      "comentario": "Reunión de trabajo",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "29d3512f-4dd9-4195-9074-1c963f04e437",
+      "codigo": "RSV-4985",
+      "fecha": "2026-12-12",
+      "hora": "13:00",
+      "personas": 6,
+      "mesaId": "6",
+      "cliente": {
+        "nombre": "Óscar Tello",
+        "telefono": "988181712",
+        "correo": ""
+      },
+      "comentario": "Aniversario",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "c5696484-60ad-4711-a0a2-77e68024cc4b",
+      "codigo": "RSV-4986",
+      "fecha": "2026-12-12",
+      "hora": "12:00",
+      "personas": 6,
+      "mesaId": "7",
+      "cliente": {
+        "nombre": "Valeria Quispe",
+        "telefono": "993301310",
+        "correo": ""
+      },
+      "comentario": "Reunión de trabajo",
+      "estado": "pendiente",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "f8507c67-0713-4adc-bd51-884eef96ecd3",
+      "codigo": "RSV-4987",
+      "fecha": "2026-12-12",
+      "hora": "21:30",
+      "personas": 6,
+      "mesaId": "7",
+      "cliente": {
+        "nombre": "María Soto",
+        "telefono": "924952160",
+        "correo": ""
+      },
+      "comentario": "Cumpleaños",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "fee7dc76-d88a-4eb1-95ab-ba04c0d7318d",
+      "codigo": "RSV-4988",
+      "fecha": "2026-12-12",
+      "hora": "12:00",
+      "personas": 6,
+      "mesaId": "8",
+      "cliente": {
+        "nombre": "Paola Salazar",
+        "telefono": "957788965",
+        "correo": ""
+      },
+      "comentario": "Reunión de trabajo",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "6465be0e-0451-40fa-9dee-19163e4fcca6",
+      "codigo": "RSV-4989",
+      "fecha": "2026-12-12",
+      "hora": "21:30",
+      "personas": 5,
+      "mesaId": "8",
+      "cliente": {
+        "nombre": "Valeria Quispe",
+        "telefono": "955736110",
+        "correo": ""
+      },
+      "comentario": "Aniversario",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "dc68633b-cad5-4dae-8975-7f85774644e0",
+      "codigo": "RSV-4990",
+      "fecha": "2026-12-13",
+      "hora": "12:00",
+      "personas": 2,
+      "mesaId": "1",
+      "cliente": {
+        "nombre": "Rosa Vega",
+        "telefono": "915239583",
+        "correo": ""
+      },
+      "comentario": "Silla para bebé",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "9de76638-1785-4c6b-bc18-b56f4657e3a2",
+      "codigo": "RSV-4991",
+      "fecha": "2026-12-13",
+      "hora": "13:00",
+      "personas": 1,
+      "mesaId": "2",
+      "cliente": {
+        "nombre": "Miguel Mena",
+        "telefono": "917303626",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "24d4c6ff-01b4-4dc7-8442-1b0087c73bc8",
+      "codigo": "RSV-4992",
+      "fecha": "2026-12-13",
+      "hora": "20:00",
+      "personas": 1,
+      "mesaId": "2",
+      "cliente": {
+        "nombre": "Jorge Salas",
+        "telefono": "924648919",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "ac69cbfa-de86-45cd-9d68-bf6d34c04822",
+      "codigo": "RSV-4993",
+      "fecha": "2026-12-13",
+      "hora": "14:30",
+      "personas": 4,
+      "mesaId": "3",
+      "cliente": {
+        "nombre": "María Soto",
+        "telefono": "926235725",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "cancelada",
+      "activo": false,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z",
+      "canceladaEn": "2026-11-26T07:53:01.628Z",
+      "canceladaPor": "admin"
+    },
+    {
+      "id": "bff20369-d247-4e39-900e-d1dc4e8d6c11",
+      "codigo": "RSV-4994",
+      "fecha": "2026-12-13",
+      "hora": "19:30",
+      "personas": 3,
+      "mesaId": "3",
+      "cliente": {
+        "nombre": "Renzo Huamán",
+        "telefono": "923210648",
+        "correo": ""
+      },
+      "comentario": "Cumpleaños",
+      "estado": "pendiente",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "31e4f4e3-9cbf-4efd-a3be-9b1e3fbb15c0",
+      "codigo": "RSV-4995",
+      "fecha": "2026-12-13",
+      "hora": "12:30",
+      "personas": 4,
+      "mesaId": "5",
+      "cliente": {
+        "nombre": "Diego Rojas",
+        "telefono": "971464119",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "2f25a67f-58ca-4cea-a4a5-7d10fdb59fdb",
+      "codigo": "RSV-4996",
+      "fecha": "2026-12-13",
+      "hora": "14:00",
+      "personas": 3,
+      "mesaId": "5",
+      "cliente": {
+        "nombre": "Andrea Cruz",
+        "telefono": "986957560",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "pendiente",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "3ad8eaa0-32be-4f62-a2ff-650b9d395da9",
+      "codigo": "RSV-4997",
+      "fecha": "2026-12-13",
+      "hora": "19:30",
+      "personas": 3,
+      "mesaId": "5",
+      "cliente": {
+        "nombre": "Paola Salazar",
+        "telefono": "972983409",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "e39527d3-4649-4586-8035-85ec0c05912a",
+      "codigo": "RSV-4998",
+      "fecha": "2026-12-13",
+      "hora": "21:00",
+      "personas": 4,
+      "mesaId": "5",
+      "cliente": {
+        "nombre": "Renzo Huamán",
+        "telefono": "939263888",
+        "correo": ""
+      },
+      "comentario": "Cumpleaños",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "e8894262-1271-4397-aeb1-dcbd47eb34e0",
+      "codigo": "RSV-4999",
+      "fecha": "2026-12-13",
+      "hora": "12:00",
+      "personas": 6,
+      "mesaId": "6",
+      "cliente": {
+        "nombre": "Grupo Ríos",
+        "telefono": "973767360",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "1411c38f-8d62-4c81-a1fc-6b2b62b93cf5",
+      "codigo": "RSV-5000",
+      "fecha": "2026-12-13",
+      "hora": "21:30",
+      "personas": 5,
+      "mesaId": "6",
+      "cliente": {
+        "nombre": "Miguel Mena",
+        "telefono": "945233024",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "8c9439a3-0d08-47b1-95c0-9f2eb3eff999",
+      "codigo": "RSV-5001",
+      "fecha": "2026-12-13",
+      "hora": "12:00",
+      "personas": 6,
+      "mesaId": "7",
+      "cliente": {
+        "nombre": "Óscar Tello",
+        "telefono": "956403163",
+        "correo": ""
+      },
+      "comentario": "Silla para bebé",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "acba2a08-00be-4cbc-a661-635383937579",
+      "codigo": "RSV-5002",
+      "fecha": "2026-12-13",
+      "hora": "13:30",
+      "personas": 5,
+      "mesaId": "7",
+      "cliente": {
+        "nombre": "Renzo Huamán",
+        "telefono": "918609567",
+        "correo": ""
+      },
+      "comentario": "Reunión de trabajo",
+      "estado": "pendiente",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "cc1fa274-6bf8-4ca2-9962-c31ac6d30dc4",
+      "codigo": "RSV-5003",
+      "fecha": "2026-12-13",
+      "hora": "19:00",
+      "personas": 6,
+      "mesaId": "7",
+      "cliente": {
+        "nombre": "Rosa Vega",
+        "telefono": "915237268",
+        "correo": ""
+      },
+      "comentario": "Cumpleaños",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "79e34249-1d9e-40a1-92ed-67c446dc143b",
+      "codigo": "RSV-5004",
+      "fecha": "2026-12-13",
+      "hora": "20:30",
+      "personas": 6,
+      "mesaId": "7",
+      "cliente": {
+        "nombre": "Pedro Lara",
+        "telefono": "952675153",
+        "correo": ""
+      },
+      "comentario": "Cumpleaños",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "2b964001-5ad8-406c-b108-6cc824ad5308",
+      "codigo": "RSV-5005",
+      "fecha": "2026-12-13",
+      "hora": "12:30",
+      "personas": 6,
+      "mesaId": "8",
+      "cliente": {
+        "nombre": "Diego Rojas",
+        "telefono": "920095293",
+        "correo": ""
+      },
+      "comentario": "Mesa cerca a la ventana",
+      "estado": "pendiente",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "f292f801-555c-4217-ba4f-e094d423202a",
+      "codigo": "RSV-5006",
+      "fecha": "2026-12-13",
+      "hora": "14:00",
+      "personas": 5,
+      "mesaId": "8",
+      "cliente": {
+        "nombre": "Rosa Vega",
+        "telefono": "954940585",
+        "correo": ""
+      },
+      "comentario": "Mesa cerca a la ventana",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "1bf35411-8c1b-429b-a76b-c55fd8f91c1b",
+      "codigo": "RSV-5007",
+      "fecha": "2026-12-13",
+      "hora": "19:30",
+      "personas": 5,
+      "mesaId": "8",
+      "cliente": {
+        "nombre": "Miguel Mena",
+        "telefono": "945873842",
+        "correo": ""
+      },
+      "comentario": "Mesa cerca a la ventana",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "4525eef3-13c0-43d8-bb68-76ca59fa0e5e",
+      "codigo": "RSV-5008",
+      "fecha": "2026-12-14",
+      "hora": "20:00",
+      "personas": 6,
+      "mesaId": "6",
+      "cliente": {
+        "nombre": "Paola Salazar",
+        "telefono": "954255786",
+        "correo": ""
+      },
+      "comentario": "Aniversario",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "af101a49-9d83-48bc-92ff-564556308e81",
+      "codigo": "RSV-5009",
+      "fecha": "2026-12-14",
+      "hora": "13:00",
+      "personas": 6,
+      "mesaId": "8",
+      "cliente": {
+        "nombre": "Jorge Salas",
+        "telefono": "978264273",
+        "correo": ""
+      },
+      "comentario": "Reunión de trabajo",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "294b4c43-0b31-4c73-b6cb-eace49f56314",
+      "codigo": "RSV-5010",
+      "fecha": "2026-12-14",
+      "hora": "20:00",
+      "personas": 6,
+      "mesaId": "8",
+      "cliente": {
+        "nombre": "María Soto",
+        "telefono": "928804012",
+        "correo": ""
+      },
+      "comentario": "Mesa cerca a la ventana",
+      "estado": "cancelada",
+      "activo": false,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z",
+      "canceladaEn": "2026-11-26T07:53:01.628Z",
+      "canceladaPor": "admin"
+    },
+    {
+      "id": "3253cee6-672c-40ad-958e-a259457aed3b",
+      "codigo": "RSV-5011",
+      "fecha": "2026-12-15",
+      "hora": "12:00",
+      "personas": 1,
+      "mesaId": "1",
+      "cliente": {
+        "nombre": "Pedro Lara",
+        "telefono": "921640817",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "98508094-f1d0-4191-8de1-76d80c4ac4da",
+      "codigo": "RSV-5012",
+      "fecha": "2026-12-15",
+      "hora": "20:30",
+      "personas": 2,
+      "mesaId": "1",
+      "cliente": {
+        "nombre": "Óscar Tello",
+        "telefono": "935102623",
+        "correo": ""
+      },
+      "comentario": "Cumpleaños",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "8381b0e7-88c0-4fed-a795-1edd394ed5fb",
+      "codigo": "RSV-5013",
+      "fecha": "2026-12-15",
+      "hora": "12:00",
+      "personas": 4,
+      "mesaId": "5",
+      "cliente": {
+        "nombre": "Paola Salazar",
+        "telefono": "944194829",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "pendiente",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "e8768845-b0ed-4f08-ad5f-e892cd0c7845",
+      "codigo": "RSV-5014",
+      "fecha": "2026-12-15",
+      "hora": "21:30",
+      "personas": 4,
+      "mesaId": "5",
+      "cliente": {
+        "nombre": "Diego Rojas",
+        "telefono": "933901234",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "pendiente",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "b26520e9-6d4a-4d77-9782-b3fa8bdf04cb",
+      "codigo": "RSV-5015",
+      "fecha": "2026-12-15",
+      "hora": "12:30",
+      "personas": 6,
+      "mesaId": "8",
+      "cliente": {
+        "nombre": "Miguel Mena",
+        "telefono": "915910107",
+        "correo": ""
+      },
+      "comentario": "Reunión de trabajo",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "421c992a-0a3b-41a5-abfd-2745f1020ae8",
+      "codigo": "RSV-5016",
+      "fecha": "2026-12-15",
+      "hora": "19:30",
+      "personas": 6,
+      "mesaId": "8",
+      "cliente": {
+        "nombre": "Carlos Ruiz",
+        "telefono": "912783564",
+        "correo": ""
+      },
+      "comentario": "Reunión de trabajo",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "d80e4bd6-a415-4c76-9b61-eccc77292640",
+      "codigo": "RSV-5017",
+      "fecha": "2026-12-15",
+      "hora": "21:00",
+      "personas": 5,
+      "mesaId": "8",
+      "cliente": {
+        "nombre": "Luis Gómez",
+        "telefono": "964110338",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "c7abcfa8-6c24-4fd1-bdc7-df57a12ab61d",
+      "codigo": "RSV-5018",
+      "fecha": "2026-12-16",
+      "hora": "12:00",
+      "personas": 2,
+      "mesaId": "2",
+      "cliente": {
+        "nombre": "Luis Gómez",
+        "telefono": "998998455",
+        "correo": ""
+      },
+      "comentario": "Silla para bebé",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "b2b9cd1d-7505-40f2-904d-25481e133fcf",
+      "codigo": "RSV-5019",
+      "fecha": "2026-12-16",
+      "hora": "13:30",
+      "personas": 5,
+      "mesaId": "6",
+      "cliente": {
+        "nombre": "Pedro Lara",
+        "telefono": "958671295",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "9006a071-68b0-4944-8863-7bde9fb38735",
+      "codigo": "RSV-5020",
+      "fecha": "2026-12-16",
+      "hora": "19:00",
+      "personas": 5,
+      "mesaId": "6",
+      "cliente": {
+        "nombre": "Renzo Huamán",
+        "telefono": "953817514",
+        "correo": ""
+      },
+      "comentario": "Mesa cerca a la ventana",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "admin",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "53611c74-8409-4d4b-b788-1f1e0e0f5e0f",
+      "codigo": "RSV-5021",
+      "fecha": "2026-12-16",
+      "hora": "20:30",
+      "personas": 5,
+      "mesaId": "6",
+      "cliente": {
+        "nombre": "María Soto",
+        "telefono": "935329475",
+        "correo": ""
+      },
+      "comentario": "Aniversario",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": null,
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "b98ae2f6-65c0-4f8e-9258-73eeea586fe7",
+      "codigo": "RSV-5022",
+      "fecha": "2026-11-28",
+      "hora": "20:30",
+      "personas": 4,
+      "mesaId": "8",
+      "cliente": {
+        "nombre": "Ana Pérez",
+        "telefono": "987654321",
+        "correo": ""
+      },
+      "comentario": "Cumpleaños, mesa cerca a la ventana",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": "42c38f4d-6d6f-4aa7-b216-1e5cd3ce416d",
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "b10e8de4-ec56-4a7b-8dd8-9428fac275f4",
+      "codigo": "RSV-5023",
+      "fecha": "2026-12-02",
+      "hora": "13:30",
+      "personas": 4,
+      "mesaId": "5",
+      "cliente": {
+        "nombre": "Ana Pérez",
+        "telefono": "987654321",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "pendiente",
+      "activo": true,
+      "origen": "web",
+      "userId": "42c38f4d-6d6f-4aa7-b216-1e5cd3ce416d",
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    },
+    {
+      "id": "b7500280-d712-4caa-8730-70df46034f22",
+      "codigo": "RSV-5024",
+      "fecha": "2026-11-24",
+      "hora": "19:00",
+      "personas": 4,
+      "mesaId": "3",
+      "cliente": {
+        "nombre": "Ana Pérez",
+        "telefono": "987654321",
+        "correo": ""
+      },
+      "comentario": "",
+      "estado": "confirmada",
+      "activo": true,
+      "origen": "web",
+      "userId": "42c38f4d-6d6f-4aa7-b216-1e5cd3ce416d",
+      "creadaEn": "2026-11-26T07:53:01.628Z",
+      "actualizadaEn": "2026-11-26T07:53:01.628Z"
+    }
+  ]
+}

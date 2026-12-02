@@ -1,0 +1,44 @@
+[
+  {
+    "id": "6a99d6c9-00ff-41ec-bc87-62db41e1899a",
+    "name": "Administrador",
+    "email": "admin@example.com",
+    "password": "$2b$10$LGOPtgCcciNIczC9MuyjIepsGIlXvYlm9WIV0kuPQ687n6K5zF15W",
+    "role": "user",
+    "createdAt": "2026-11-22T12:22:44.776Z"
+  },
+  {
+    "id": "4bab371e-3fde-406a-962a-33c4e6dde5fb",
+    "name": "Juan Pérez",
+    "email": "juan@example.com",
+    "password": "$2b$10$Q.p8Tgu0f1Qn8k6S551vO.FITxvSU4iCQa02AfnK8vusTYk7thpo2",
+    "role": "user",
+    "createdAt": "2026-11-22T12:24:23.125Z"
+  },
+  {
+    "id": "4a15ec56-3b95-4799-87af-1022c97317b2",
+    "name": "Carla Rojas",
+    "email": "admin@lamesa.pe",
+    "password": "$2b$10$7HhxNnMgdTt7FkvrJubTvusv1fcLZ1XY2KVsv13yBFASJf5FZW2fy",
+    "role": "admin",
+    "phone": "",
+    "createdAt": "2026-11-26T03:57:43.802Z"
+  },
+  {
+    "id": "42c38f4d-6d6f-4aa7-b216-1e5cd3ce416d",
+    "name": "Ana Pérez",
+    "email": "ana@correo.com",
+    "password": "$2b$10$27aOuaYCotKDKuyZlI4BOewmoWSbyOycLc96w1pwe/khF9nmug0KG",
+    "role": "user",
+    "phone": "987654321",
+    "createdAt": "2026-11-26T03:57:43.868Z"
+  },
+  {
+    "id": "743144e3-2366-4b19-acbe-65075383499e",
+    "name": "Ederson Chunga",
+    "email": "eder@gmail.com",
+    "password": "$2b$10$hEE8O0jyZdEVW.VBIC/6Ze2K/u5Lg/lq1gaD.HGHMKjdmeWEtvKrm",
+    "role": "user",
+    "createdAt": "2026-12-02T15:12:25.559Z"
+  }
+]

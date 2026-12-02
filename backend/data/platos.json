@@ -1,0 +1,148 @@
+{
+  "platos": [
+    {
+      "id": "a860ed15900d363da5e954ca92832d01",
+      "nombre": "Ceviche clásico",
+      "descripcion": "Pescado fresco, limón, ají limo y camote glaseado.",
+      "categoria": "entradas",
+      "precio": 42,
+      "imagen": "ceviche.jpeg",
+      "etiquetas": [
+        "Recomendado"
+      ],
+      "disponible": true
+    },
+    {
+      "id": "91cdf12ba5922776a6e518e17a45b871",
+      "nombre": "Lomo saltado",
+      "descripcion": "Wok a fuego alto con cebolla, tomate y papas fritas.",
+      "categoria": "fondos",
+      "precio": 48,
+      "imagen": "Lomo-Saltado.jpeg",
+      "etiquetas": [
+        "Más pedido"
+      ],
+      "disponible": true
+    },
+    {
+      "id": "13ee7af6b48ffe6359f9716a38a6b540",
+      "nombre": "Anticuchos",
+      "descripcion": "Corazón macerado a la parrilla con papa dorada.",
+      "categoria": "entradas",
+      "precio": 32,
+      "imagen": "anticuchos.jpeg",
+      "etiquetas": [
+        "Parrilla"
+      ],
+      "disponible": true
+    },
+    {
+      "id": "b36a035d99171a31b4170bb6bd3176fa",
+      "nombre": "Causa limeña",
+      "descripcion": "Papa amarilla en capas, pollo, palta y huevo.",
+      "categoria": "entradas",
+      "precio": 28,
+      "imagen": "causa-limena.jpeg",
+      "etiquetas": [
+        "Vegetariano opcional"
+      ],
+      "disponible": true
+    },
+    {
+      "id": "64acc363a14ea0104bfa2cefe4d5ffdd",
+      "nombre": "Cuy chactado",
+      "descripcion": "Crocante por fuera, jugoso por dentro, con ají.",
+      "categoria": "fondos",
+      "precio": 65,
+      "imagen": "cuy.jpeg",
+      "etiquetas": [
+        "Andino"
+      ],
+      "disponible": true
+    },
+    {
+      "id": "bd9ea7781a85447c701b7c37e12e366f",
+      "nombre": "Pachamanca",
+      "descripcion": "Carnes y tubérculos cocidos bajo tierra.",
+      "categoria": "fondos",
+      "precio": 58,
+      "imagen": "pachamanca.png",
+      "etiquetas": [
+        "Para compartir"
+      ],
+      "disponible": true
+    },
+    {
+      "id": "bb9809e0cae9f6865f81345d54ebf1d8",
+      "nombre": "Juane amazónico",
+      "descripcion": "Arroz, pollo y huevo envueltos en hoja de bijao.",
+      "categoria": "fondos",
+      "precio": 39,
+      "imagen": "Juane.jpeg",
+      "etiquetas": [
+        "Amazónico"
+      ],
+      "disponible": true
+    },
+    {
+      "id": "5343433cef046c9ee43f18084d32c8b4",
+      "nombre": "Rocoto relleno",
+      "descripcion": "Rocoto arequipeño con carne, queso y pasas.",
+      "categoria": "fondos",
+      "precio": 44,
+      "imagen": "rocoto_relleno.jpeg",
+      "etiquetas": [
+        "Picante"
+      ],
+      "disponible": true
+    },
+    {
+      "id": "62fd19325f193c8a904a0e637f83cf3f",
+      "nombre": "Suspiro limeño",
+      "descripcion": "Manjar blanco con merengue al oporto y canela.",
+      "categoria": "postres",
+      "precio": 18,
+      "imagen": "suspiro-limeno.jpeg",
+      "etiquetas": [
+        "Clásico"
+      ],
+      "disponible": true
+    },
+    {
+      "id": "ee7bf72e879c7a0673262f24b70026c5",
+      "nombre": "Picarones",
+      "descripcion": "Buñuelos de zapallo y camote con miel de chancaca.",
+      "categoria": "postres",
+      "precio": 16,
+      "imagen": "picarones.jpeg",
+      "etiquetas": [
+        "Para compartir"
+      ],
+      "disponible": true
+    },
+    {
+      "id": "532373ca2406c71bdc89e6e734ff6c2b",
+      "nombre": "Chicha morada",
+      "descripcion": "Maíz morado, piña, canela y clavo. Jarra de 1 litro.",
+      "categoria": "bebidas",
+      "precio": 20,
+      "imagen": "chicha-morada.jpeg",
+      "etiquetas": [
+        "Sin alcohol"
+      ],
+      "disponible": true
+    },
+    {
+      "id": "16837627657cab253ec233064d45757a",
+      "nombre": "Pisco sour",
+      "descripcion": "Pisco quebranta, limón, jarabe y amargo de angostura.",
+      "categoria": "bebidas",
+      "precio": 26,
+      "imagen": "pisco-sour.jpeg",
+      "etiquetas": [
+        "Bandera"
+      ],
+      "disponible": true
+    }
+  ]
+}
