@@ -25,7 +25,7 @@ export default function Inicio() {
           </div>
           <div className="col-lg-6 hero-texto">
             <span className="abierto"><i /> Abierto hoy · 12:00–16:00 y 19:00–23:00</span>
-            <h1 className="display-4 fw-bold mt-3 titulo-display">Restaurante <em>La Mesa</em></h1>
+            <h1 className="display-4 fw-bold mt-3 titulo-display">Restaurante <em>La Mesa Piurana</em></h1>
             <p className="fs-5 text-secondary mb-4">Cocina peruana · San Isidro, Lima</p>
             {user && <p className="bienvenida">¡Hola, {user.name.split(' ')[0]}! ¿Qué día te esperamos?</p>}
             <h2 className="h6 fw-bold mb-1">Horario de atención</h2>
